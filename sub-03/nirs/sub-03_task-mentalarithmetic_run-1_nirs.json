@@ -1,0 +1,10 @@
+{
+  "TaskName": "mentalarithmetic",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 6,
+  "NIRSSourceOptodeCount": 3,
+  "NIRSDetectorOptodeCount": 3,
+  "RecordingDuration": 250.1,
+  "RecordingType": "epoched",
+  "EpochLength": 250.1
+}

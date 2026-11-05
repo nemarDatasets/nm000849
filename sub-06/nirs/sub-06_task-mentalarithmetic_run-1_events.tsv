@@ -1,0 +1,4 @@
+onset	duration	trial_type	value
+0.0	10.1	baseline	1.0
+10.1	120.0	mod	1.0
+130.1	120.0	resting	1.0

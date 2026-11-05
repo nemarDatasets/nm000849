@@ -1,0 +1,12 @@
+{
+  "id": "github_flexelectronicslab_fnirs_rigid_arithmetic_3bank",
+  "cid": "github:flexelectronicslab/fnirs_rigid-arithmetic-3bank",
+  "format": "table",
+  "n_selected": 80,
+  "n_ok": 80,
+  "n_fail": 0,
+  "subjects": 10,
+  "hours": 5.558,
+  "rt_all": true,
+  "converter_commit": "ca02b73ce3"
+}
