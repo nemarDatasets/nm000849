@@ -1,0 +1,2658 @@
+{
+ "id": "github_flexelectronicslab_fnirs_rigid_arithmetic_3bank",
+ "n_files": 80,
+ "checked": 80,
+ "files": [
+  {
+   "file": "sub-01/nirs/sub-01_task-mentalarithmetic_run-10_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000535,
+    "hbr": 8.32e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-01/nirs/sub-01_task-mentalarithmetic_run-1_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0003395,
+    "hbr": 6.35e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-01/nirs/sub-01_task-mentalarithmetic_run-2_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0003295,
+    "hbr": 0.000178
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-01/nirs/sub-01_task-mentalarithmetic_run-3_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000382,
+    "hbr": 5.495e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-01/nirs/sub-01_task-mentalarithmetic_run-4_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0005995,
+    "hbr": 8.539999999999999e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-01/nirs/sub-01_task-mentalarithmetic_run-5_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0005095,
+    "hbr": 3.6649999999999996e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-01/nirs/sub-01_task-mentalarithmetic_run-6_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000677,
+    "hbr": 5.45e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-01/nirs/sub-01_task-mentalarithmetic_run-7_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0003555,
+    "hbr": 7.075e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-01/nirs/sub-01_task-mentalarithmetic_run-8_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000282,
+    "hbr": 3.77e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-01/nirs/sub-01_task-mentalarithmetic_run-9_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000453,
+    "hbr": 9.95e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-mentalarithmetic_run-10_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000416,
+    "hbr": 0.00023700000000000001
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-mentalarithmetic_run-1_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000356,
+    "hbr": 0.000178
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-mentalarithmetic_run-2_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000719,
+    "hbr": 0.000113
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-mentalarithmetic_run-3_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000757,
+    "hbr": 0.000132
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-mentalarithmetic_run-4_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000494,
+    "hbr": 9.28e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-mentalarithmetic_run-5_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0003035,
+    "hbr": 7.34e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-mentalarithmetic_run-6_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0004894999999999999,
+    "hbr": 8.67e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-mentalarithmetic_run-7_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000169,
+    "hbr": 0.0001195
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-mentalarithmetic_run-8_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0006325,
+    "hbr": 0.000124
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-mentalarithmetic_run-9_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000687,
+    "hbr": 9.69e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-mentalarithmetic_run-10_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.00113,
+    "hbr": 0.000222
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-mentalarithmetic_run-1_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000497,
+    "hbr": 0.000185
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-mentalarithmetic_run-2_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000708,
+    "hbr": 8.245e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-mentalarithmetic_run-3_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000407,
+    "hbr": 0.000171
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-mentalarithmetic_run-4_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000767,
+    "hbr": 0.00013450000000000002
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-mentalarithmetic_run-5_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.00192,
+    "hbr": 0.0002665
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-mentalarithmetic_run-6_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.00215,
+    "hbr": 0.000186
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-mentalarithmetic_run-7_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0005794999999999999,
+    "hbr": 0.000459
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-mentalarithmetic_run-8_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.001655,
+    "hbr": 0.000288
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-mentalarithmetic_run-9_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0004905,
+    "hbr": 0.0003775
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-mentalarithmetic_run-10_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000814,
+    "hbr": 0.000156
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-mentalarithmetic_run-1_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000797,
+    "hbr": 7.065e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-mentalarithmetic_run-2_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.005585,
+    "hbr": 0.00031749999999999997
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-mentalarithmetic_run-3_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000478,
+    "hbr": 9.77e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-mentalarithmetic_run-4_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000525,
+    "hbr": 0.0001165
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-mentalarithmetic_run-5_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0003985,
+    "hbr": 8.765e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-mentalarithmetic_run-6_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0009005,
+    "hbr": 0.000128
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-mentalarithmetic_run-7_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.002855,
+    "hbr": 0.000118
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-mentalarithmetic_run-8_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000612,
+    "hbr": 0.000236
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-mentalarithmetic_run-9_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0008385,
+    "hbr": 0.000108
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-mentalarithmetic_run-10_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000168,
+    "hbr": 0.000227
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-mentalarithmetic_run-1_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0004045,
+    "hbr": 0.000221
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-mentalarithmetic_run-2_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000759,
+    "hbr": 5.8150000000000004e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-mentalarithmetic_run-3_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0001965,
+    "hbr": 0.0004035
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-mentalarithmetic_run-4_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000165,
+    "hbr": 0.000309
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-mentalarithmetic_run-5_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000275,
+    "hbr": 0.000265
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-mentalarithmetic_run-6_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0004315,
+    "hbr": 0.000226
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-mentalarithmetic_run-7_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0006275,
+    "hbr": 7.335e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-mentalarithmetic_run-8_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000281,
+    "hbr": 0.000113
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-mentalarithmetic_run-9_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000128,
+    "hbr": 0.000113
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-mentalarithmetic_run-1_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0006265,
+    "hbr": 0.000198
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-mentalarithmetic_run-2_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.00127,
+    "hbr": 8.485e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-mentalarithmetic_run-3_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000619,
+    "hbr": 7.93e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-mentalarithmetic_run-4_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.001325,
+    "hbr": 5.75e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-mentalarithmetic_run-5_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.00188,
+    "hbr": 0.000178
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-mentalarithmetic_run-6_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.00104,
+    "hbr": 8.91e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-mentalarithmetic_run-1_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000705,
+    "hbr": 4.33e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-mentalarithmetic_run-2_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000335,
+    "hbr": 8.505000000000001e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-mentalarithmetic_run-3_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000365,
+    "hbr": 3.35e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-mentalarithmetic_run-4_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0011,
+    "hbr": 0.000112
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-mentalarithmetic_run-5_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.00183,
+    "hbr": 6.645e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-mentalarithmetic_run-6_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0003925,
+    "hbr": 3.44e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-mentalarithmetic_run-1_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0007475,
+    "hbr": 5.685e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-mentalarithmetic_run-2_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000469,
+    "hbr": 3.735e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-mentalarithmetic_run-3_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000226,
+    "hbr": 3.4949999999999996e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-mentalarithmetic_run-4_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000679,
+    "hbr": 7.16e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-mentalarithmetic_run-5_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0006995,
+    "hbr": 4.195e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-mentalarithmetic_run-6_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0006724999999999999,
+    "hbr": 5.3e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-mentalarithmetic_run-1_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000389,
+    "hbr": 3.6e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-mentalarithmetic_run-2_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0005325,
+    "hbr": 5.9e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-mentalarithmetic_run-3_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0003775,
+    "hbr": 0.00011
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-mentalarithmetic_run-4_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000861,
+    "hbr": 7.03e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-mentalarithmetic_run-5_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.00176,
+    "hbr": 0.0004665
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-mentalarithmetic_run-6_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0005955,
+    "hbr": 7.045e-05
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-mentalarithmetic_run-1_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0004645,
+    "hbr": 0.0002185
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-mentalarithmetic_run-2_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000643,
+    "hbr": 0.000103
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-mentalarithmetic_run-3_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000669,
+    "hbr": 0.0005055000000000001
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-mentalarithmetic_run-4_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.00029350000000000003,
+    "hbr": 0.000352
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-mentalarithmetic_run-5_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.0003465,
+    "hbr": 0.000164
+   },
+   "wavelengths": [],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-mentalarithmetic_run-6_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D2 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S3_D3 hbo\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S1_D1 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S2_D2 hbr\" will be set to \"misc\".",
+    "No BIDS -> MNE mapping found for channel type \"NIRSCWHBR\". Type of channel \"S3_D3 hbr\" will be set to \"misc\"."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 6,
+   "types": {
+    "hbo": 3,
+    "hbr": 3
+   },
+   "n_fnirs": 6,
+   "sfreq": 10.0,
+   "n_times": 2501,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "hbo": 0.000298,
+    "hbr": 0.000191
+   },
+   "wavelengths": [],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "hbo": 240,
+  "hbr": 240
+ },
+ "sfreqs": [
+  10.0
+ ],
+ "annotations_total": 240,
+ "verdict": "LOAD_OK",
+ "seconds": 15.2
+}

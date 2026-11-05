@@ -1,0 +1,18 @@
+{
+ "id": "github_flexelectronicslab_fnirs_rigid_arithmetic_3bank",
+ "cid": "github:flexelectronicslab/fnirs_rigid-arithmetic-3bank",
+ "decision": "convert",
+ "reason": "",
+ "family": "table",
+ "fam_order": "4",
+ "hours": "unknown",
+ "participants": "10",
+ "format": "generic:csv",
+ "device": "unknown",
+ "licence": "unknown",
+ "size_gb": "0.01",
+ "n_files": "15",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/github/flexelectronicslab_fnirs_rigid-arithmetic-3bank",
+ "title": "FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank"
+}

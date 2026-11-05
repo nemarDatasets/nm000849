@@ -1,0 +1,141 @@
+{
+ "cid": "github:flexelectronicslab/fnirs_rigid-arithmetic-3bank",
+ "code": "census-2026-11-04c",
+ "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/github/flexelectronicslab_fnirs_rigid-arithmetic-3bank",
+ "time": "2026-11-04T13:54:31Z",
+ "recordings": [
+  {
+   "format": "generic:csv",
+   "path": "CSV/Participant_08.csv",
+   "size": 1220123,
+   "n_samples": 16578,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 10,
+   "duration_s": null,
+   "why": "16578 rows x 10 cols, fs=None (), dur=Nones, tokens=['hbo']"
+  },
+  {
+   "format": "generic:csv",
+   "path": "CSV/Participant_02.csv",
+   "size": 1853437,
+   "n_samples": 25445,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 10,
+   "duration_s": null,
+   "why": "25445 rows x 10 cols, fs=None (), dur=Nones, tokens=['hbo']"
+  },
+  {
+   "format": "generic:csv",
+   "path": "CSV/Participant_10.csv",
+   "size": 1234613,
+   "n_samples": 16526,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 10,
+   "duration_s": null,
+   "why": "16526 rows x 10 cols, fs=None (), dur=Nones, tokens=['hbo']"
+  },
+  {
+   "format": "generic:csv",
+   "path": "CSV/Participant_03.csv",
+   "size": 1863427,
+   "n_samples": 25312,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 10,
+   "duration_s": null,
+   "why": "25312 rows x 10 cols, fs=None (), dur=Nones, tokens=['hbo']"
+  },
+  {
+   "format": "generic:csv",
+   "path": "CSV/Participant_07.csv",
+   "size": 1206489,
+   "n_samples": 16560,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 10,
+   "duration_s": null,
+   "why": "16560 rows x 10 cols, fs=None (), dur=Nones, tokens=['hbo']"
+  },
+  {
+   "format": "generic:csv",
+   "path": "CSV/Participant_09.csv",
+   "size": 1228291,
+   "n_samples": 16539,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 10,
+   "duration_s": null,
+   "why": "16539 rows x 10 cols, fs=None (), dur=Nones, tokens=['hbo']"
+  },
+  {
+   "format": "generic:csv",
+   "path": "CSV/Participant_05.csv",
+   "size": 1863057,
+   "n_samples": 25249,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 10,
+   "duration_s": null,
+   "why": "25249 rows x 10 cols, fs=None (), dur=Nones, tokens=['hbo']"
+  },
+  {
+   "format": "generic:csv",
+   "path": "CSV/Participant_04.csv",
+   "size": 1837197,
+   "n_samples": 25369,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 10,
+   "duration_s": null,
+   "why": "25369 rows x 10 cols, fs=None (), dur=Nones, tokens=['hbo']"
+  },
+  {
+   "format": "generic:csv",
+   "path": "CSV/Participant_06.csv",
+   "size": 1208729,
+   "n_samples": 16557,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 10,
+   "duration_s": null,
+   "why": "16557 rows x 10 cols, fs=None (), dur=Nones, tokens=['hbo']"
+  },
+  {
+   "format": "generic:csv",
+   "path": "CSV/Participant_01.csv",
+   "size": 1834971,
+   "n_samples": 25494,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 10,
+   "duration_s": null,
+   "why": "25494 rows x 10 cols, fs=None (), dur=Nones, tokens=['hbo']"
+  }
+ ],
+ "sidecars": [],
+ "participants": [],
+ "channels_tsv": [],
+ "events_types": {},
+ "errors": [],
+ "exts": {
+  "csv": 10,
+  "md": 4,
+  "html": 1
+ },
+ "n_files": 15,
+ "bytes": 15370782,
+ "n_entries": 15,
+ "bids_dirs": [],
+ "kind_counts": {
+  "readme": 3,
+  "generic": 10
+ },
+ "generic_derivative_skipped": 0,
+ "generic_candidates": 10,
+ "state": "measured",
+ "seconds": 3.5,
+ "_enrich_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
+}

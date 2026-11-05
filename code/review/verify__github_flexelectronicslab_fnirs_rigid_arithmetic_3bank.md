@@ -1,0 +1,7 @@
+VERIFY: RESOLVED
+Verifier: lane 9 verify w2b, 2026-11-05T12:40Z. Tree R6/work/github_flexelectronicslab_fnirs_rigid_arithmetic_3bank/bids, last STATE gated_ok 12:13:23Z (fb-l9-l9-w2w-01-ca02b73ce3, snapshot ca02b73ce3). First review written: R6/reviews/github_flexelectronicslab_fnirs_rigid_arithmetic_3bank.md (VERDICT: PASS, 0 P0/P1, P2 1, P3 3).
+(1) Gate: validator 0 errors; round trip 80/80 exact, MNE 80/80; events 240 = 240; privacy 0 findings in 346 files (tokens_checked 0 is plausible: the codes are the plain numbers 01-10, and the CSV has no name/date columns).
+(2) Changes in this wave: DatasetType "derivative" + GeneratedBy (HOMER quote of CSV/README.md); 80 epoch runs (P1-5 10 blocks, P6-10 6 blocks of 2501 rows; RecordingType "epoched"); events from the label column (baseline/mod/hard/resting), with meanings matching CSV/README.md. Wavelengths [660, 840] are in probe/wavelengths, and the provenance text matches both sources: RAW/README.md legend "LED_1 - Bank_1, 840nm", "LED_2 - Bank_1, 660nm" (read in the download), and the paper PMC11853267: "the chosen values were 660 nm and 840 nm". Licence CC-BY-NC-4.0 and paper DOI match README.md. sub-06 run-1/run-6 equal the source blocks exactly (S<k> HbO = HbO_bk<k>/HOb_bk3, HbR = Hbb_bk<k>).
+(3) No P0.
+(4) No earlier findings (first review).
+Follow-up P2: run index = file order (all 2-digit blocks first, then all 3-digit), not the recording order (the README protocol alternates them); add that to known_gaps.

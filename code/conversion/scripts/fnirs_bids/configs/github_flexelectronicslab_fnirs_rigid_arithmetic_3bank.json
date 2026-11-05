@@ -1,0 +1,72 @@
+{
+ "reader": "epochs",
+ "include_regex": "(^|/)CSV/Participant_\\d+\\.csv$",
+ "subject_regex": "Participant_(\\d+)\\.csv$",
+ "task": "mentalarithmetic",
+ "task_source": "README.md: 'collected ... during mental arithmetic and resting periods'",
+ "epochs": {
+  "source": "csv_blocks",
+  "time_col": "time",
+  "label_col": "label",
+  "columns": {
+   "Hbb_bk1": [
+    "HbR",
+    1,
+    1
+   ],
+   "Hbb_bk2": [
+    "HbR",
+    2,
+    2
+   ],
+   "Hbb_bk3": [
+    "HbR",
+    3,
+    3
+   ],
+   "HbO_bk1": [
+    "HbO",
+    1,
+    1
+   ],
+   "HbO_bk2": [
+    "HbO",
+    2,
+    2
+   ],
+   "HOb_bk3": [
+    "HbO",
+    3,
+    3
+   ]
+  },
+  "columns_source": "README.md: 'data converted to deoxygenated hemoglobin (Hbb) and oxygenated hemoglobin (HbO)'; header HbO_bk1, HbO_bk2, HOb_bk3 (bank 3 spelled HOb in the header); 'The three optode separations are: 15mm (bank 3), 17.5mm (bank 2), 20mm (bank 1)'",
+  "entities": {
+   "run": "{epoch_label}"
+  }
+ },
+ "fs_source": "CSV/README.md: 'Data collected at 10 Hz'; the time column steps by 0.1 s",
+ "wavelengths": [
+  660,
+  840
+ ],
+ "wavelengths_evidence": "source README: RAW/README.md legend 'LED_1 - Bank_1, 840nm', 'LED_2 - Bank_1, 660nm' (same for banks 2, 3); paper doi 10.3390/bios15020092 (PMC11853267) 2.1.1: 'the chosen values were 660 nm and 840 nm'",
+ "license": "CC-BY-NC-4.0",
+ "license_evidence": "README.md: 'This work is licensed under a CC BY-NC 4.0 International License'",
+ "paper_doi": "10.3390/bios15020092",
+ "paper_doi_evidence": "README.md: 'If you use this data, please cite it as https://doi.org/10.3390/bios15020092'",
+ "dataset_type": "derivative",
+ "dataset_type_note": "CSV/README.md: 'Files converted to oxygenated and deoxygenated hemoglobin concentrations using HOMER'. Each participant file stacks trial blocks (a baseline from -10 s, a 2-minute math segment and a 2-minute resting segment) and the time column restarts in every block. The raw ADC files are not in the release (RAW/ holds only a README; SNIRF 'coming soon'), and the continuous session cannot be rebuilt from the blocks.",
+ "layout_note": "Each optode bank is written as one source-detector pair, bank k = S<k>_D<k> (separations stated by the README: 20 mm bank 1, 17.5 mm bank 2, 15 mm bank 3)",
+ "events_note": "trial_type is the release's label column (baseline; mod = 2-minute moderate math, 2-digit; hard = 2-minute hard math, 3-digit; resting = 2-minute segment after each math segment, as defined in CSV/README.md); each run of equal labels is one event.",
+ "participants_note": [
+  "README.md: 10 participants; participants 1-5 followed 5 cycles and participants 6-10 followed 3 cycles of math/rest (different baseline lengths)."
+ ],
+ "known_gaps": [
+  "Epoch-only release: the runs are the released trial blocks in file order (run 1..N per participant); the release's trial column restarts for each math type, so the math type is given by the events; the long resting baselines of the protocol are not in the CSV files"
+ ],
+ "known_issues": [
+  "The Hb unit is not stated in the release (channels.tsv units n/a)",
+  "The probe wavelengths (660, 840 nm) come from the release's RAW README and the paper; the converted files hold HbO/HbR only"
+ ]
+}

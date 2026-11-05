@@ -1,0 +1,46 @@
+{
+ "id": "github_flexelectronicslab_fnirs_rigid_arithmetic_3bank",
+ "cid": "github:flexelectronicslab/fnirs_rigid-arithmetic-3bank",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 252,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 251,
+   "warning:TOO_FEW_AUTHORS": 1
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 80,
+  "ok": 80,
+  "data_exact": 80,
+  "n_times_ok": 80,
+  "time_equal": 80,
+  "mne_ok": 80
+ },
+ "events": {
+  "expected": 240,
+  "tsv": 240,
+  "src_stim_rows": 240,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 346,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 346,
+ "bytes": 14188637,
+ "subjects": 10,
+ "hours": 5.558,
+ "verdict": "GATE_OK",
+ "reasons": []
+}
