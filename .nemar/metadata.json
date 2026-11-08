@@ -1,9 +1,36 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS during mental arithmetic with a rigid probe (FlexElectronicsLab 2026)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 10 participants performing mental arithmetic (moderate two-digit and hard three-digit additions) alternating with rest. Data were acquired at the FP1 forehead site with a custom miniaturized rigid wireless device with three source-detector banks (660 and 840 nm, 10 Hz). This BIDS-NIRS copy contains the depositor's released derivative files, with oxygenated and deoxygenated hemoglobin concentrations stored as epoched trial blocks.",
+  "methods_description": "A custom wearable wireless fNIRS device with three LED banks (source-detector separations of 20, 17.5 and 15 mm) was placed on FP1 and sampled at 10 Hz at 660 and 840 nm. Participants completed cycles of a 2-minute math segment followed by a 2-minute rest segment, preceded by a baseline. Participants 1-5 completed 5 cycles and participants 6-10 completed 3 cycles. The depositor converted the signals to HbO and HbR concentrations using HOMER.",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "FlexElectronicsLab": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "mental arithmetic"
+    },
+    {
+      "term": "wearable device"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "hemoglobin concentration"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.3390/bios15020092",
@@ -21,48 +48,26 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "fNIRS during mental arithmetic with a rigid probe (FlexElectronicsLab 2026)",
-  "license": "CC-BY-NC-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "13.47 MB (81 files)"
+    "31.90 MB (97 files)"
   ],
   "formats": [
+    ".csv",
+    ".html",
     ".json",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt"
   ],
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 10 participants performing mental arithmetic (moderate 2-digit and hard 3-digit math) alternating with rest. Data were collected with a custom miniaturized rigid wearable device with three source-detector banks placed over the forehead (FP1) and sampled at 660 and 840 nm. This BIDS-NIRS copy contains the depositor's released derivative files, with oxygenated and deoxygenated hemoglobin concentrations stored as epoched trial blocks in SNIRF format.",
-  "methods_description": "A custom miniaturized rigid fNIRS device with three optode banks (source-detector separations of 20, 17.5 and 15 mm) was placed at FP1. Participants alternated 2-minute math segments (moderate or hard) with 2-minute resting segments. Participants 1-5 completed 5 cycles and participants 6-10 completed 3 cycles. Signals were converted to HbO and HbR concentrations with HOMER by the depositor.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "mental arithmetic"
-    },
-    {
-      "term": "wearable device"
-    },
-    {
-      "term": "hemoglobin concentration"
-    },
-    {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "cognitive workload"
-    }
-  ],
-  "source_hash": "dd19400975f2183e64c594e2dacd3ce82ac89b2ade3f7fa32e6710de3946aadf"
+  "source_hash": "6053bc655bb494957092a2be34a17ca0eac0dcd53dec9c41c007b36ccdf1f62e"
 }
