@@ -1,0 +1,262 @@
+{
+ "nm": "nm000849",
+ "written_utc": "2026-11-08T16:55:20Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000849",
+  "branch": "main",
+  "sha": "93e70463cb0631c2be2e3d2e6c5ee7ae7a5a3486",
+  "commit_date": "2026-11-05T16:25:47+00:00",
+  "commit_subject": "1.0.1: add sourcedata/ (original release, 15 files), code/ (conversion code ca02b73ce3, review, gate), code/qc/ (units, channels)",
+  "cloned_utc": "2026-11-08T15:29:28Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.3390/bios15020092",
+  "title": "Wearable Wireless Functional Near-Infrared Spectroscopy System for Cognitive Activity Monitoring",
+  "source_kind": "NCBI PMC efetch (OA JATS)",
+  "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11853267",
+  "indexed_text": "text/nm000849__0.txt",
+  "kind": "paper",
+  "first_author": "Mauro Victorio",
+  "year": 2025,
+  "licence_of_this_copy": "creativecommons.org/licenses/by/4.0/",
+  "plain_text": "text/nm000849.txt",
+  "meta": "text/nm000849.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "GitHub README of FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank (this release) describes the same rigid 3-bank device, FP1 placement and the two timing protocols",
+    "deposit": "ReferencesAndLinks GitHub repository and doi:10.3390/bios15020092",
+    "quote": "This dataset was collected using a custom miniaturized rigid device with 3 sets of optodes placed on the prefrontal cortex (e.g., FP1) during mental arithmetic and resting periods.",
+    "location": "record > GitHub README",
+    "source": "https://raw.githubusercontent.com/FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank/HEAD/README.md [repository record (DataCite / repository API + attached release documents); paper doi:; record > GitHub README, paragraph 1 of text/nm000849__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "two groups of 5 participants",
+    "deposit": "10 sub-* folders",
+    "quote": "The first group of 5 participants had 10 min of rest before and after the arithmetic tasks",
+    "location": "2. Materials and Methods > 2.3. Human Subject Testing",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11853267 [NCBI PMC efetch (OA JATS); paper doi:10.3390/bios15020092; 2. Materials and Methods > 2.3. Human Subject Testing, paragraph 21 of text/nm000849__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "three-digit and two-digit additions with rest",
+    "deposit": "TaskName mentalarithmetic, 80 recordings",
+    "quote": "For this study, participants performed a series of three-digit and two-digit additions",
+    "location": "2. Materials and Methods > 2.3. Human Subject Testing",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11853267 [NCBI PMC efetch (OA JATS); paper doi:10.3390/bios15020092; 2. Materials and Methods > 2.3. Human Subject Testing, paragraph 21 of text/nm000849__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "custom wearable wireless fNIRS, 660/840 nm, 3 LED banks, 10 Hz",
+    "deposit": "10 Hz, 3 x 3 table layout, 3 pairs",
+    "quote": "All measurements were collected at 10 Hz.",
+    "location": "2. Materials and Methods > 2.3. Human Subject Testing",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11853267 [NCBI PMC efetch (OA JATS); paper doi:10.3390/bios15020092; 2. Materials and Methods > 2.3. Human Subject Testing, paragraph 20 of text/nm000849__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Victorio M. et al. (Biosensors 2025), FIU",
+    "deposit": "Authors: FlexElectronicsLab"
+   }
+  ],
+  "note": null
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": null,
+   "paper": {
+    "value": "custom (lab-built wearable wireless fNIRS device)",
+    "quote": "This dataset was collected using a custom miniaturized rigid device with 3 sets of optodes",
+    "location": "record > GitHub README",
+    "source": "https://raw.githubusercontent.com/FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank/HEAD/README.md [repository record (DataCite / repository API + attached release documents); paper doi:; record > GitHub README, paragraph 1 of text/nm000849__9.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": null,
+   "paper": {
+    "value": [
+     660,
+     840
+    ],
+    "quote": "The calculation of both oxy- and deoxy-hemoglobin changes required readings at two different wavelengths, and the chosen values were 660 nm and 840 nm.",
+    "location": "2. Materials and Methods > 2.1. Hardware > 2.1.1. LED Characterization",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11853267 [NCBI PMC efetch (OA JATS); paper doi:10.3390/bios15020092; 2. Materials and Methods > 2.1. Hardware > 2.1.1. LED Characterization, paragraph 10 of text/nm000849__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": 10.0,
+    "file": "sub-01/nirs/sub-01_task-mentalarithmetic_run-10_nirs.json (SamplingFrequency; 1 distinct value(s) over 80 sidecars)"
+   },
+   "paper": {
+    "value": 10,
+    "quote": "All measurements were collected at 10 Hz.",
+    "location": "2. Materials and Methods > 2.3. Human Subject Testing",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11853267 [NCBI PMC efetch (OA JATS); paper doi:10.3390/bios15020092; 2. Materials and Methods > 2.3. Human Subject Testing, paragraph 20 of text/nm000849__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_sources",
+   "deposit": {
+    "value": 3,
+    "file": "sub-01/nirs/sub-01_task-mentalarithmetic_run-10_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 80 sidecars)"
+   },
+   "paper": {
+    "value": 3,
+    "quote": "LEDs were arranged in three banks at 20.2 mm, 17.7 mm, and 15.2 mm source–detector distances",
+    "location": "2. Materials and Methods > 2.1. Hardware",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11853267 [NCBI PMC efetch (OA JATS); paper doi:10.3390/bios15020092; 2. Materials and Methods > 2.1. Hardware, paragraph 7 of text/nm000849__0.txt]"
+   },
+   "verdict": "agree",
+   "note": "three LED banks (660 + 840 nm LED in each)"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 3,
+    "file": "sub-01/nirs/sub-01_task-mentalarithmetic_run-10_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 3,
+    "quote": "There were no substantial differences between the three channels.",
+    "location": "3. Results > 3.1. Device Validation Studies",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11853267 [NCBI PMC efetch (OA JATS); paper doi:10.3390/bios15020092; 3. Results > 3.1. Device Validation Studies, paragraph 24 of text/nm000849__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": [
+     20.2,
+     17.7,
+     15.2
+    ],
+    "quote": "LEDs were arranged in three banks at 20.2 mm, 17.7 mm, and 15.2 mm source–detector distances",
+    "location": "2. Materials and Methods > 2.1. Hardware",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11853267 [NCBI PMC efetch (OA JATS); paper doi:10.3390/bios15020092; 2. Materials and Methods > 2.1. Hardware, paragraph 7 of text/nm000849__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "the release README rounds these to 20, 17.5 and 15 mm"
+  },
+  {
+   "fact": "placement.holder",
+   "deposit": null,
+   "paper": {
+    "value": "custom miniaturized rigid circuit-board probe",
+    "quote": "This dataset was collected using a custom miniaturized rigid device with 3 sets of optodes",
+    "location": "record > GitHub README",
+    "source": "https://raw.githubusercontent.com/FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank/HEAD/README.md [repository record (DataCite / repository API + attached release documents); paper doi:; record > GitHub README, paragraph 1 of text/nm000849__9.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.anchors_10_20",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "Fp1"
+    ],
+    "quote": "participants were asked to perform arithmetic calculations with our device placed on the FP1 region",
+    "location": "3. Results > 3.2. Real-Time Assessment of Cognitive Activity in Group 1",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11853267 [NCBI PMC efetch (OA JATS); paper doi:10.3390/bios15020092; 3. Results > 3.2. Real-Time Assessment of Cognitive Activity in Group 1, paragraph 25 of text/nm000849__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "prefrontal cortex"
+    ],
+    "quote": "a custom miniaturized rigid device with 3 sets of optodes placed on the prefrontal cortex (e.g., FP1)",
+    "location": "record > GitHub README",
+    "source": "https://raw.githubusercontent.com/FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank/HEAD/README.md [repository record (DataCite / repository API + attached release documents); paper doi:; record > GitHub README, paragraph 1 of text/nm000849__9.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 10,
+    "file": "sub-* folders (10); participants.tsv rows 10"
+   },
+   "paper": {
+    "value": 10,
+    "quote": "The dataset includes data from 10-participants. || The second group of 5 participants had 20 min of rest before and 30 min of rest after the arithmetic tasks",
+    "location": "record > GitHub README ; 2. Materials and Methods > 2.3. Human Subject Testing",
+    "source": "https://raw.githubusercontent.com/FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank/HEAD/README.md [repository record (DataCite / repository API + attached release documents); paper doi:; record > GitHub README, paragraph 2 of text/nm000849__9.txt] ; https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11853267 [NCBI PMC efetch (OA JATS); paper doi:10.3390/bios15020092; 2. Materials and Methods > 2.3. Human Subject Testing, paragraph 21 of text/nm000849__0.txt]"
+   },
+   "verdict": "agree",
+   "note": "two groups of 5 with different rest protocols"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Institutional Review Board of Florida International University",
+   "quote": "approved by the Institutional Review Board of Florida International University (FIU 22-0506)",
+   "location": "back > Institutional Review Board Statement",
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11853267 [NCBI PMC efetch (OA JATS); paper doi:10.3390/bios15020092; back > Institutional Review Board Statement, paragraph 38 of text/nm000849__0.txt]"
+  },
+  "protocol_number": {
+   "value": "FIU 22-0506",
+   "quote": "approved by the Institutional Review Board of Florida International University (FIU 22-0506)",
+   "location": "back > Institutional Review Board Statement",
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11853267 [NCBI PMC efetch (OA JATS); paper doi:10.3390/bios15020092; back > Institutional Review Board Statement, paragraph 38 of text/nm000849__0.txt]"
+  },
+  "consent": {
+   "value": "written informed consent",
+   "quote": "Subjects gave written informed consent before participating in the study.",
+   "location": "2. Materials and Methods > 2.3. Human Subject Testing",
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11853267 [NCBI PMC efetch (OA JATS); paper doi:10.3390/bios15020092; 2. Materials and Methods > 2.3. Human Subject Testing, paragraph 22 of text/nm000849__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "fNIRS during mental arithmetic with a rigid probe (FlexElectronicsLab 2026)",
+  "parsed": {
+   "surname": "FlexElectronicsLab",
+   "year": 2026
+  },
+  "document_first_author": "Mauro Victorio",
+  "document_year": 2025,
+  "mismatches": [
+   {
+    "field": "first author",
+    "name": "FlexElectronicsLab",
+    "document": "Mauro Victorio"
+   },
+   {
+    "field": "year",
+    "name": 2026,
+    "document": 2025,
+    "note": "release year vs paper year may differ legitimately; Names never change without Bruno"
+   }
+  ]
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "vague",
+   "why": "no standard placement system named"
+  },
+  "cap_rule": "no cap manufacturer/model named"
+ }
+}

@@ -6,5 +6,6 @@
   "NIRSDetectorOptodeCount": 3,
   "RecordingDuration": 250.1,
   "RecordingType": "epoched",
-  "EpochLength": 250.1
+  "EpochLength": 250.1,
+  "Manufacturer": "custom (lab-built wearable wireless fNIRS device)"
 }
