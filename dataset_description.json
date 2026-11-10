@@ -30,5 +30,10 @@
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3390/bios15020092).",
   "EthicsApprovals": [
     "approved by the Institutional Review Board of Florida International University (FIU 22-0506)"
+  ],
+  "Funding": [
+    "National Science Foundation, IIS 2037328",
+    "National Science Foundation, EEC 1160483",
+    "National Science Foundation, 1R01CA297854-01"
   ]
 }

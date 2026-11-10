@@ -1,3 +1,7 @@
+1.0.3
+  - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
+  - dataset_description.json: Funding added (3 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.3390/bios15020092).
+
 1.0.2
   - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 93e70463cb06; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
   - sourcedata/paper/ added: 10.3390_bios15020092.pdf, 10.3390_bios15020092.txt, LICENSE.txt (CC-BY).
