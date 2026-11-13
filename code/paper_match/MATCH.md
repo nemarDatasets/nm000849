@@ -2,7 +2,7 @@
 
 - Paper: Mauro Victorio (first author) (2025). Wearable Wireless Functional Near-Infrared Spectroscopy System for Cognitive Activity Monitoring. Biosensors. https://doi.org/10.3390/bios15020092
 - Association: confirmed (data statement: GitHub README of FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank (this release) describes the same rigid 3-bank device, FP1 placement and the tw [...]; N: two groups of 5 participants / deposit 10 sub-* folders; task: three-digit and two-digit additions with rest / deposit TaskName mentalarithmetic, 80 recordings; device: custom wearable wireless fNIRS, 660/840 nm, 3 LED banks, 10 Hz / deposit 10 Hz, 3 x 3 table layout, 3 pairs; authors: Victorio M. et al. (Biosensors 2025), FIU / deposit Authors: FlexElectronicsLab).
-- Match made by the facts lane against commit 93e70463cb0631c2be2e3d2e6c5ee7ae7a5a3486; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 93e70463cb06 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
