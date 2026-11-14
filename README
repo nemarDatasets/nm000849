@@ -1,5 +1,7 @@
 # FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank
 
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.3390%2Fbios15020092-blue)](https://doi.org/10.3390/bios15020092)
+
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
 ## Dataset type: derivative
