@@ -1,5 +1,5 @@
-Licence of the original release (github:flexelectronicslab/fnirs_rigid-arithmetic-3bank) as stated by the source: unknown
-Licence URL: unknown
-Licence statement source: unknown
-Redistribution (census reading of the licence): none stated
+Licence of the original release (github:flexelectronicslab/fnirs_rigid-arithmetic-3bank) as stated by the source: CC-BY-NC-4.0 (LICENSE.md: Creative Commons Attribution-NonCommercial 4.0 International)
+Licence URL: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+Licence statement source: LICENSE.md of the GitHub repository (GET 2026-11-13)
+Redistribution (census reading of the licence): non-commercial
 This private NEMAR copy of the original files was approved by Bruno Aristimunha (24 Oct 2026, private copy allowed). It is not a publication or redistribution of the release; obtain the data from the original repository.

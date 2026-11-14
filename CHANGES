@@ -1,3 +1,6 @@
+1.0.6
+  - README and sourcedata licence lines updated to match the source's stated licence (re-checked 2026-11-13)
+
 1.0.5
   - Name changed to "fNIRS during mental arithmetic and rest with a wearable rigid forehead probe (Victorio et al. 2025)" (was "fNIRS during mental arithmetic with a rigid probe (FlexElectronicsLab 2026)")
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve

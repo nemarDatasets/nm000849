@@ -5,7 +5,7 @@
 - Source: github github:flexelectronicslab/fnirs_rigid-arithmetic-3bank, URL https://github.com/FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank
 - Title (repository metadata): FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank
 - Retrieved: 2026-11-04T00:08:07Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: unknown (unknown); see LICENCE-source.txt.
+- Licence stated by the source: CC-BY-NC-4.0 (LICENSE.md of the GitHub repository); see LICENCE-source.txt.
 - Files: 15 of 15 original files (15,370,782 of 15,370,782 bytes), same relative paths as released. Archives are kept as released (not unpacked).
 - Checksums: github_flexelectronicslab_fnirs_rigid-arithmetic-3bank/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_none": 15}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 2 files) are not part of the release and are not included.
