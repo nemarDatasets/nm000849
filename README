@@ -44,7 +44,6 @@ fNIRS dataset collected using custom miniaturized rigid device with 3 banks on F
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled by this conversion (the released files are already processed by the depositor, see Dataset type). The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 80 of 80 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
 - Notes from the readers: events from the label column: each run of equal labels is one event (onset = its first time stamp, duration = its sample count / sampling rate); one epoch per run: the table stacks the epochs and the time column restarts at each epoch; time as stated in that column (epochs are separate segments; the gaps between them are not in the release); probe wavelengths [660.0, 840.0] nm (hemoglobin-only source file) from source README: RAW/README.md legend 'LED_1 - Bank_1, 840nm', 'LED_2 - Bank_1, 660nm' (same for banks 2, 3); paper doi 10.3390/bios15020092 (PMC11853267) 2.1.1: 'the chosen values were 660 nm and 840 nm'.
 
 ## Known issues
