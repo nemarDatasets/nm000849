@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during mental arithmetic and rest with a wearable rigid forehead probe (Victorio et al. 2025)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 10 participants performing mental arithmetic (two-digit and three-digit additions) alternating with rest, acquired with a custom miniaturized wearable wireless rigid probe with three LED banks placed over FP1. The release contains preprocessed hemoglobin concentration (HbO/HbR) epochs at 660 and 840 nm, converted to BIDS-NIRS (SNIRF). It supports research on wearable fNIRS systems for cognitive activity monitoring.",
-  "methods_description": "A custom wearable wireless rigid forehead fNIRS device with three source-detector banks (20, 17.5 and 15 mm separations) at FP1 recorded at 10 Hz using 660 and 840 nm LEDs. Each trial block comprised a baseline, a 2-minute math segment (moderate 2-digit or hard 3-digit) and a 2-minute rest segment. Participants 1-5 completed 5 math/rest cycles and participants 6-10 completed 3. Signals were converted to HbO and HbR concentrations with HOMER by the depositor.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 10 participants performing mental arithmetic (moderate 2-digit and hard 3-digit additions) alternating with rest, acquired with a custom miniaturized wearable rigid forehead probe with three source-detector banks over FP1. The release contains HbO and HbR concentration data (660 and 840 nm, 10 Hz) as depositor-processed trial epochs, converted to BIDS-NIRS/SNIRF. It supports evaluation of a wearable wireless fNIRS system for cognitive activity monitoring.",
+  "methods_description": "A custom wearable wireless fNIRS device with three LED banks (source-detector separations 20, 17.5 and 15 mm) was placed at FP1 and sampled at 10 Hz at 660 and 840 nm. Each trial block comprised a baseline, a 2-minute math segment and a 2-minute rest segment; participants 1-5 completed 5 cycles and participants 6-10 completed 3 cycles. Data were converted to hemoglobin concentrations with HOMER.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -37,11 +37,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "mental arithmetic"
     },
     {
@@ -52,6 +47,9 @@
     },
     {
       "term": "hemoglobin concentration"
+    },
+    {
+      "term": "cognitive workload"
     }
   ],
   "related_identifiers": [
@@ -106,5 +104,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "b497ea90475f6cd241dab81895ab525276d19d73dd96b0d47bcac82016279152"
+  "source_hash": "a33f5317d202ef9ba62f7c8ad158e0995dead1d3ca8f2dfb62957839619d2776"
 }
