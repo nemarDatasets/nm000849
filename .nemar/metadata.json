@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during mental arithmetic and rest with a wearable rigid forehead probe (Victorio et al. 2025)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 10 participants performing mental arithmetic (moderate 2-digit and hard 3-digit additions) alternating with rest. Data were acquired with a custom miniaturized wearable rigid forehead probe with three LED/detector banks placed at FP1, using 660 and 840 nm wavelengths. This BIDS-NIRS copy contains released derivative oxygenated and deoxygenated hemoglobin concentration epochs converted to SNIRF.",
-  "methods_description": "A custom wireless rigid fNIRS device with three source-detector banks (20, 17.5 and 15 mm separations) at FP1 recorded at 10 Hz with 660 and 840 nm wavelengths. Participants completed blocks of a 2-minute math segment followed by a 2-minute rest, with 5 cycles (participants 1-5) or 3 cycles (participants 6-10). Signals were converted to HbO and HbR concentrations using HOMER by the depositors.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 10 participants performing mental arithmetic (two-digit and three-digit additions) alternating with rest, acquired with a custom miniaturized wearable wireless rigid probe with three LED banks placed over FP1. The release contains preprocessed hemoglobin concentration (HbO/HbR) epochs at 660 and 840 nm, converted to BIDS-NIRS (SNIRF). It supports research on wearable fNIRS systems for cognitive activity monitoring.",
+  "methods_description": "A custom wearable wireless rigid forehead fNIRS device with three source-detector banks (20, 17.5 and 15 mm separations) at FP1 recorded at 10 Hz using 660 and 840 nm LEDs. Each trial block comprised a baseline, a 2-minute math segment (moderate 2-digit or hard 3-digit) and a 2-minute rest segment. Participants 1-5 completed 5 math/rest cycles and participants 6-10 completed 3. Signals were converted to HbO and HbR concentrations with HOMER by the depositor.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -45,7 +45,7 @@
       "term": "mental arithmetic"
     },
     {
-      "term": "wearable sensor"
+      "term": "wearable device"
     },
     {
       "term": "prefrontal cortex"
@@ -106,5 +106,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "902b723cd557891657608d8ab18e8252ec8b0aa60f5929055ffcd34c9c2a56d1"
+  "source_hash": "b497ea90475f6cd241dab81895ab525276d19d73dd96b0d47bcac82016279152"
 }
