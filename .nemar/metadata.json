@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS during mental arithmetic and rest with a wearable rigid forehead probe (Victorio et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 10 participants performing mental arithmetic (two- and three-digit additions) alternating with rest. Data were acquired at FP1 with a custom miniaturized wearable rigid forehead probe with three LED banks (660 and 840 nm, 10 Hz). The released files are depositor-processed HbO/HbR concentration epochs, converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "A custom wearable wireless fNIRS device with a rigid probe and three source-detector banks (20, 17.5 and 15 mm separation) was placed on FP1, sampling at 10 Hz at 660 and 840 nm. Each trial block comprised a baseline, a 2-minute math segment and a 2-minute rest segment. Participants 1-5 completed 5 cycles and participants 6-10 completed 3 cycles. The depositor converted the signals to oxygenated and deoxygenated hemoglobin concentrations using HOMER.",
+  "title": "FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset recorded with a custom miniaturized rigid wearable wireless device with three optode banks placed over FP1. Ten participants performed mental arithmetic tasks (moderate two-digit and hard three-digit math) alternating with rest. This BIDS-NIRS derivative contains epoched oxygenated and deoxygenated hemoglobin concentrations (660 and 840 nm, 10 Hz) converted from the depositor's released files.",
+  "methods_description": "Data were acquired with a custom wearable wireless fNIRS device with three LED/detector banks (source-detector separations 20, 17.5 and 15 mm) at 660 and 840 nm and 10 Hz. Participants completed cycles of baseline, 2-minute math, and 2-minute rest segments (5 cycles for participants 1-5, 3 cycles for participants 6-10). Signals were converted to HbO and HbR concentrations using HOMER by the depositor.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -48,10 +48,10 @@
       "term": "wearable device"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "hemoglobin concentration"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "prefrontal cortex"
     }
   ],
   "related_identifiers": [
@@ -104,7 +104,8 @@
     ".sh",
     ".snirf",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "source_hash": "273464c5048f256c1c9c884dda002f9eb69f7a06aa54a28d0ef181bfd5addfee"
+  "source_hash": "8804583435a26447e2892841f3a6a81060b55a4d56711dca6899cefddb8bb255"
 }
