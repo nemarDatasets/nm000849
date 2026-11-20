@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS during mental arithmetic and rest with a wearable rigid forehead probe (Victorio et al. 2025)",
+  "Name": "FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-NC-4.0",
