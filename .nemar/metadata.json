@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset recorded from the forehead (FP1) of 10 participants using a custom miniaturized rigid wearable wireless device with three source-detector banks (660 and 840 nm, 10 Hz). Participants alternated between moderate (2-digit) and hard (3-digit) mental arithmetic and resting segments. This BIDS-NIRS derivative copy contains epoched oxygenated and deoxygenated hemoglobin concentration data (HbO/HbR) converted with HOMER, with 80 epoch-level runs.",
-  "methods_description": "fNIRS was recorded with a custom rigid wearable wireless device with three LED/detector banks (source-detector separations 20, 17.5 and 15 mm) placed at FP1, using 660 and 840 nm wavelengths at 10 Hz. Participants performed blocks of a baseline, 2-minute mental arithmetic (2-digit or 3-digit additions) and 2-minute rest. Participants 1-5 completed 5 cycles and participants 6-10 completed 3 cycles. Signals were converted to HbO and HbR concentrations using HOMER.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 10 participants performing mental arithmetic (moderate 2-digit and hard 3-digit additions) alternating with rest. Data were acquired with a custom miniaturized rigid wearable wireless device with three LED banks (660 and 840 nm) placed at FP1. This BIDS-NIRS copy contains released derivative oxygenated and deoxygenated hemoglobin concentration epochs, converted to SNIRF.",
+  "methods_description": "A custom wearable wireless rigid fNIRS device with 3 source-detector banks (20, 17.5 and 15 mm separations; 660 and 840 nm) sampled at 10 Hz over FP1. Each trial block comprised a baseline, a 2-minute math segment and a 2-minute rest segment. Participants 1-5 completed 5 math/rest cycles and participants 6-10 completed 3. Signals were converted to HbO and HbR concentrations with HOMER by the depositor.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -37,9 +37,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "Near-infrared spectroscopy"
     },
     {
       "term": "mental arithmetic"
@@ -52,9 +50,6 @@
     },
     {
       "term": "prefrontal cortex"
-    },
-    {
-      "term": "cognitive workload"
     }
   ],
   "related_identifiers": [
@@ -94,7 +89,7 @@
     "nirs"
   ],
   "sizes": [
-    "31.90 MB (97 files)"
+    "45.37 MB (177 files)"
   ],
   "formats": [
     ".csv",
@@ -110,5 +105,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ddfe8c64425534973693d553c20dc70cacba452ad19c6eae5d2ae5c1ef900434"
+  "source_hash": "3bbd8e59a3a07aabbd87db7f6129b1d4555b380088613271100c067b3fb0e03a"
 }
