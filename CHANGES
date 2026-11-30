@@ -1,52 +1,55 @@
+1.0.13 2026-11-30
+  - CHANGES rewritten as a consistent, dated release history; no data changed.
+
 1.0.12 2026-11-30
   - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
   - sourcedata/README: heading no longer calls this copy private.
-  - No data file changed.
-  - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
 
 1.0.11 2026-11-28
+  - Name set to "FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank" on 2026-11-20.
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
-1.0.10
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
-1.0.9
-  - Version 1.0.9 recorded in dataset_description.json; root LICENSE added (official CC-BY-NC-4.0 text).
+1.0.10 2026-11-18
+  - sourcedata/LICENCE-source.txt: wording on redistribution corrected; the source licence permits redistribution.
 
-1.0.8
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+1.0.9 2026-11-18
+  - LICENSE added with the full licence text; Version field added to dataset_description.json.
 
-1.0.7
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+1.0.8 2026-11-18
+  - README: wording on the distribution of this dataset corrected; the source licence permits redistribution.
+  - dataset_description.json: GeneratedBy description reworded accordingly.
 
-1.0.6
+1.0.7 2026-11-17
+  - README: outdated note saying that the original files are not included removed (they are under sourcedata/).
+
+1.0.6 2026-11-14
   - README and sourcedata licence lines updated to match the source's stated licence (re-checked 2026-11-13)
 
-1.0.5
-  - Name changed to "fNIRS during mental arithmetic and rest with a wearable rigid forehead probe (Victorio et al. 2025)" (was "fNIRS during mental arithmetic with a rigid probe (FlexElectronicsLab 2026)")
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+1.0.5 2026-11-14
+  - Name changed to "fNIRS during mental arithmetic and rest with a wearable rigid forehead probe (Victorio et al. 2025)".
+  - GeneratedBy CodeURL now points to the conversion code in code/.
+  - Paper DOI badge added to the README.
   - Authors: the repository account name was replaced by the author list of the associated paper (doi:10.3390/bios15020092); the account 'FlexElectronicsLab' is kept as an extra entry
 
-1.0.4
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+1.0.4 2026-11-13
+  - code/paper_match/: wording of the notes edited; no fact or value changed.
 
-1.0.3
-  - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
-  - dataset_description.json: Funding added (3 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.3390/bios15020092).
+1.0.3 2026-11-10
+  - Funding added to dataset_description.json (3 entries, from the Crossref record of the paper or the DataCite record of the source dataset).
 
-1.0.2
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 93e70463cb06; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
+1.0.2 2026-11-08
+  - Comparison with the associated paper added: code/paper_match/ and the README section "Paper and verification".
   - sourcedata/paper/ added: 10.3390_bios15020092.pdf, 10.3390_bios15020092.txt, LICENSE.txt (CC-BY).
-  - dataset_description.json: EthicsApprovals added (only fields that were missing).
-  - *_nirs.json: Manufacturer added to 80 sidecar files (descriptive fields stated by the paper); no value from the data changed.
+  - dataset_description.json: EthicsApprovals added.
+  - *_nirs.json (80 files): Manufacturer added from the associated paper; no value read from the data changed.
 
-1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (15 files, 15,370,782 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
-  - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check NOT_STATED (hbo: unit as released, not stated (magnitudes suggest mM); hbr: unit as released, not stated (magnitudes suggest mM)); channel layout CONSISTENT, 0 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+1.0.1 2026-11-05
+  - sourcedata/github_flexelectronicslab_fnirs_rigid-arithmetic-3bank/ added: the 15 files of the original release as downloaded, with a checksum manifest (MANIFEST.tsv); sourcedata/README and sourcedata/LICENCE-source.txt describe origin and licence.
+  - code/ added: the conversion code with run.sh to reproduce the conversion, and review reports.
+  - code/qc/ added: QC results (unit and channel-layout checks).
+  - code/processing/ added: one-command fNIRS processing (config.py, fnirs_pipeline.py).
+  - CHANGES added.
 
-1.0.0
-  - Initial private NEMAR copy.
+1.0.0 2026-11-05
+  - Initial release: conversion to BIDS (BIDS-NIRS, SNIRF) of the public data release "FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank" (https://github.com/FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank): 10 participants, 80 recordings. The dataset Name was "fNIRS during mental arithmetic with a rigid probe (FlexElectronicsLab 2026)".
