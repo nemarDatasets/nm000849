@@ -2,7 +2,7 @@ VERDICT: PASS
 
 # QA review: github_flexelectronicslab_fnirs_rigid_arithmetic_3bank (github:flexelectronicslab/fnirs_rigid-arithmetic-3bank), converter ca02b73ce3, epochs reader (csv_blocks)
 
-Reviewer: lane 9 verify w2b, 2026-11-05 ~12:40Z. Tree R6/work/<ID>/bids (STATE gated_ok 12:13:23Z, fb-l9-l9-w2w-01-ca02b73ce3).
+Reviewer: lane 9 verify w2b, 2026-11-05 ~12:40Z. Tree R6work/<ID>/bids (STATE gated_ok 12:13:23Z, fb-l9-l9-w2w-01-ca02b73ce3).
 
 ## Summary
 There are 10 participant CSV files (HOMER-converted HbO/HbR, 3 optode banks, 10 Hz). Each file stacks 2501-row trial blocks

@@ -1,87 +1,35 @@
 # FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank
 
-[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.3390%2Fbios15020092-blue)](https://doi.org/10.3390/bios15020092)
+This NEMAR dataset contains the released fNIRS recordings converted to BIDS-NIRS/SNIRF. `DatasetType` is `derivative`: the source files contain preprocessed, epoched hemoglobin concentrations, not raw continuous recordings. Source repository: https://github.com/FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank. Cite doi:10.3390/bios15020092.
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+## Dataset summary
 
-## Dataset type: derivative
+- 10 subjects (`sub-01` through `sub-10`) and 80 SNIRF recordings.
+- 6 channels per recording: 3 `NIRSCWHBO` and 3 `NIRSCWHBR`, 480 channels total.
+- Sampling rate: 10 Hz. Total recording duration: 5.558 hours (5.56 h).
+- License: CC-BY-NC-4.0. Ethics approval: FIU IRB 22-0506.
+- Each released epoch is represented as a separate run. Signal values were not filtered, resampled, cropped, or rescaled during conversion.
 
-- Preprocessed/epoched as released by the depositor: this copy converts the released derivative files, not a raw recording. CSV/README.md: 'Files converted to oxygenated and deoxygenated hemoglobin concentrations using HOMER'. Each participant file stacks trial blocks (a baseline from -10 s, a 2-minute math segment and a 2-minute resting segment) and the time column restarts in every block. The raw ADC files are not in the release (RAW/ holds only a README; SNIRF 'coming soon'), and the continuous session cannot be rebuilt from the blocks.
-- dataset_description.json therefore says DatasetType "derivative", with this statement in GeneratedBy.
-- Each released epoch (trial segment) is its own run (sidecar RecordingType "epoched"); epochs are separate segments, they were not joined, and the time between them is not in the release.
+## Directory layout
 
-## Original description (repository metadata, shortened)
+```text
+sub-01/ ... sub-10/                  BIDS subject data; 80 SNIRF recordings total
+derivatives/neuralreport/           QC report: report.html, summary.json, README.md,
+                                    dataset_description.json
+sourcedata/                         GitHub release files (CSV and README), source notes,
+                                    subject mapping, and the associated paper
+  github_flexelectronicslab_fnirs_rigid-arithmetic-3bank/
+                                    Preserved source release files
+  paper/                            Paper PDF, extracted text, and license
+code/                               Conversion, processing, QC, and review materials
+  qc/                               QC tables, JSON summaries, and three PNG figures
+```
 
-fNIRS dataset collected using custom miniaturized rigid device with 3 banks on FP1, captured during mental
+The neuralreport summary covers 10 subjects and 80 recordings at 10 Hz, with 6 channels per recording; its HTML report is approximately 115 KB. The three QC PNG figures remain in `code/qc/`, and the associated paper PDF remains in `sourcedata/paper/`. These are retained as dataset documentation and source material. The `sourcedata/` directory contains the preserved GitHub release files, including CSV and README files; see [sourcedata/README](sourcedata/README) for provenance and inventory.
 
-## Source
+## Data notes
 
-- Repository: github (github:flexelectronicslab/fnirs_rigid-arithmetic-3bank)
-- URL: https://github.com/FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank
-- Creators (repository metadata): FlexElectronicsLab
-- Publication year: 2026
-- Licence stated by the source: CC-BY-NC-4.0
-- Associated paper: doi:10.3390/bios15020092 (Wearable Wireless Functional Near-Infrared Spectroscopy System for Cognitive Activity Monitoring) [dataset config (reviewed)]
+The released files contain oxygenated and deoxygenated hemoglobin concentrations, converted to `NIRSCWHBO` and `NIRSCWHBR`. Wavelengths reported by the source and paper are 660 nm and 840 nm. The CSV time column restarts within each epoch, so intervals between epochs are unavailable. Channel units are not stated by the release. Optode coordinates are unavailable in the converted recordings.
 
-## Contents of this copy
+Only `participant_id` is listed in `participants.tsv`. Source identifiers that could identify participants were replaced with pseudonymous labels; the mapping is in `sourcedata/subject_mapping.tsv`.
 
-- Recordings converted: 80 of 80 selected (table files in the release); subjects: 10; total duration: 5.558 h.
-- fNIRS recording files found by the census, by format: {'table': 10}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'html': 1}. They stay available from the source repository.
-- Tasks (BIDS task labels): mentalarithmetic.
-- Wavelengths (census, nm): 660; 840.
-- Signal type (census): Hb concentration (table names/headers).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 240, 'NIRSCWHBR': 240}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Participants
-
-- participants.tsv lists the 10 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
-- README.md: 10 participants; participants 1-5 followed 5 cycles and participants 6-10 followed 3 cycles of math/rest (different baseline lengths).
-
-## Conversion
-
-- Epoch-only release files (each epoch written as its own run) were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR); values are unchanged. Each optode bank is written as one source-detector pair, bank k = S<k>_D<k> (separations stated by the README: 20 mm bank 1, 17.5 mm bank 2, 15 mm bank 3); no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
-- No signal was filtered, resampled, cropped or rescaled by this conversion (the released files are already processed by the depositor, see Dataset type). The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- Notes from the readers: events from the label column: each run of equal labels is one event (onset = its first time stamp, duration = its sample count / sampling rate); one epoch per run: the table stacks the epochs and the time column restarts at each epoch; time as stated in that column (epochs are separate segments; the gaps between them are not in the release); probe wavelengths [660.0, 840.0] nm (hemoglobin-only source file) from source README: RAW/README.md legend 'LED_1 - Bank_1, 840nm', 'LED_2 - Bank_1, 660nm' (same for banks 2, 3); paper doi 10.3390/bios15020092 (PMC11853267) 2.1.1: 'the chosen values were 660 nm and 840 nm'.
-
-## Known issues
-
-- The Hb unit is not stated in the release (channels.tsv units n/a).
-- The probe wavelengths (660, 840 nm) come from the release's RAW README and the paper; the converted files hold HbO/HbR only.
-
-## Optode positions
-
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
-- Census position class: (e) none.
-
-## Events
-
-- 240 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- trial_type is the release's label column (baseline; mod = 2-minute moderate math, 2-digit; hard = 2-minute hard math, 3-digit; resting = 2-minute segment after each math segment, as defined in CSV/README.md); each run of equal labels is one event.
-
-## Known gaps
-
-- Epoch-only release: the runs are the released trial blocks in file order (run 1..N per participant); the release's trial column restarts for each math type, so the math type is given by the events; the long resting baselines of the protocol are not in the CSV files.
-
-## Source data, code and quality checks (version 1.0.1)
-
-- sourcedata/github_flexelectronicslab_fnirs_rigid-arithmetic-3bank/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check NOT_STATED (hbo: unit as released, not stated (magnitudes suggest mM); hbr: unit as released, not stated (magnitudes suggest mM)); channel layout CONSISTENT, 0 outlier recordings.
-
-## Paper and verification
-
-- Paper: Mauro Victorio (first author) (2025). Wearable Wireless Functional Near-Infrared Spectroscopy System for Cognitive Activity Monitoring. Biosensors. https://doi.org/10.3390/bios15020092
-- Association with this dataset: confirmed (data statement: GitHub README of FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank (this release) describes the same rigid 3-bank device, FP1 placement and the tw [...]; N: two groups of 5 participants / deposit 10 sub-* folders; task: three-digit and two-digit additions with rest / deposit TaskName mentalarithmetic, 80 recordings; device: custom wearable wireless fNIRS, 660/840 nm, 3 LED banks, 10 Hz / deposit 10 Hz, 3 x 3 table layout, 3 pairs; authors: Victorio M. et al. (Biosensors 2025), FIU / deposit Authors: FlexElectronicsLab).
-- Checked against this deposit at commit 93e70463cb06 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.3390_bios15020092.pdf, sourcedata/paper/10.3390_bios15020092.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
-- Agrees (4): device.sampling_rate_hz (10); placement.n_sources (3); placement.n_channels (3); participants.n (10).
-- Filled in from the paper (2): Manufacturer = custom (lab-built wearable wireless fNIRS device) in *_nirs.json (80 files) (doi:10.3390/bios15020092, record > GitHub README, paragraph 1); EthicsApprovals = approved by the Institutional Review Board of Florida International University (FIU 22-0506) in dataset_description.json (doi:10.3390/bios15020092, back > Institutional Review Board Statement, paragraph 38).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (5): device.wavelengths_nm (660, 840); placement.sd_distance_mm (20.2, 17.7, 15.2); placement.holder (custom miniaturized rigid circuit-board probe); placement.anchors_10_20 (Fp1); placement.regions (prefrontal cortex).
-- Disagrees (0): nothing.
-- Ethics (paper): "approved by the Institutional Review Board of Florida International University (FIU 22-0506)" (doi:10.3390/bios15020092, back > Institutional Review Board Statement, paragraph 38); consent: "Subjects gave written informed consent before participating in the study.".
-## SNIRF container notes
-- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
-- All 80 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.

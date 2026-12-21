@@ -1,7 +1,7 @@
 # Plain text of the paper: Mauro Victorio (first author) (2025). Wearable Wireless Functional Near-Infrared Spectroscopy System for Cognitive Activity Monitoring. Biosensors. https://doi.org/10.3390/bios15020092
 # Source of this copy: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11853267 (publishedVersion (PMC)), retrieved 2026-11-08T15:29:40Z; source sha256 bc0ff262420cf8c64c2c0bfcb3ca42c154895bf39476ecf8840594b22a014c78.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (JATS (lxml)). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text by the text extraction workflow (JATS (lxml)). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 ## abstract
 

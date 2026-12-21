@@ -1,7 +1,7 @@
 {
  "id": "github_flexelectronicslab_fnirs_rigid_arithmetic_3bank",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/github_flexelectronicslab_fnirs_rigid_arithmetic_3bank/bids",
+ "tree": ".",
  "n_recordings": 80,
  "n_read": 80,
  "read_errors": [],

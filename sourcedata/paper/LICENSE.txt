@@ -5,5 +5,5 @@ File: 10.3390_bios15020092.pdf (sha256 b5a57a1e473d22a15082a5f47ecf589f0ed90ae03
 PDF downloaded from: https://pmc-oa-opendata.s3.amazonaws.com/PMC11853267.1/PMC11853267.1.pdf (publishedVersion (PMC)).
 PDF licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: NCBI PMC Article Datasets on AWS, metadata s3://pmc-oa-opendata/PMC11853267.1/PMC11853267.1.json field "license_code" = 'CC BY' (is_pmc_openaccess true).
 File: 10.3390_bios15020092.txt: plain text of the copy at https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11853267 (publishedVersion (PMC)); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: text/nm000849.meta.json (licence_of_this_copy); text record text/nm000849.txt; retrieved 2026-11-08T15:29:40Z.
+Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: text/source.meta.json (licence_of_this_copy); text record text/source.txt; retrieved 2026-11-08T15:29:40Z.
 Please cite the paper; the licence terms above apply to these files.

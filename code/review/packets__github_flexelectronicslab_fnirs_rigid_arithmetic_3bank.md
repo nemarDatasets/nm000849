@@ -1,9 +1,9 @@
 # Review packet: github_flexelectronicslab_fnirs_rigid_arithmetic_3bank
 
 - cid: github:flexelectronicslab/fnirs_rigid-arithmetic-3bank | family: table | census format: generic:csv | device: unknown | licence: unknown | census hours unknown | census participants 10
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/github_flexelectronicslab_fnirs_rigid_arithmetic_3bank/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/ca02b73ce3/scripts/fnirs_bids (commit ca02b73ce3)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/ca02b73ce3/scripts/fnirs_bids/configs/github_flexelectronicslab_fnirs_rigid_arithmetic_3bank.json
+- BIDS tree: .
+- converter snapshot: . (commit ca02b73ce3)
+- dataset config: .
 
 ## Gate report
 ```json
@@ -111,10 +111,10 @@
       "Description": "Preprocessed/epoched as released by the depositor: this copy converts the released derivative files, not a raw recording. CSV/README.md: 'Files converted to oxygenated and deoxygenated hemoglobin concentrations using HOMER'. Each participant file stacks trial blocks (a baseline from -10 s, a 2-minute math segment and a 2-minute resting segment) and the time column restarts in every block. The raw ADC files are not in the release (RAW/ holds only a README; SNIRF 'coming soon'), and the continuous session cannot be rebuilt from the blocks."
     },
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter (fnirs-bids-tools, scripts/fnirs_bids)",
       "Version": "ca02b73ce3",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "CodeURL": "https://github.com/converter authors/fnirs-bids-tools/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR copy"
     }
   ],
   "SourceDatasets": [
@@ -154,7 +154,7 @@ sub-10
 ```
 # FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
 ## Dataset type: derivative
 

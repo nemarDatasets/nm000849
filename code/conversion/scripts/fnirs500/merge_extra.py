@@ -1,10 +1,10 @@
-"""Merge the OpenAlex/Exa/OSF-related lane outputs (R5/extra, subagent b098fd36) into R5/verify (idempotent).
+"""Merge the OpenAlex/Exa/OSF-related lane outputs (R5/extra, supplementary process) into R5/verify (idempotent).
 
     python3 merge_extra.py R5
 
 - verify/candidates.base.jsonl: backup of candidates.jsonl taken the first time this runs.
 - verify/candidates.jsonl = current candidates.jsonl + extra/verify/candidates.jsonl rows whose cid is not present yet
-  (idempotent; survives a rebuild of candidates.jsonl by the main lane).
+  (idempotent; survives a rebuild of candidates.jsonl by the primary process).
 - extra/verify/lists/<g>.jsonl -> verify/lists/x-<g>.jsonl; extra/verify/peeks/<g>.jsonl -> verify/peeks/x-<g>.jsonl;
   extra/lists/osf-related.jsonl -> verify/lists/osf-related.jsonl (classify keeps a non-empty list over an empty one).
 Copies are written to <name>.tmp and renamed, so a classify run never reads half a file. Prints a JSON summary.
@@ -31,7 +31,7 @@ def merge(r5):
     base = os.path.join(v, 'candidates.base.jsonl')
     if not os.path.exists(base):
         atomic_copy(os.path.join(v, 'candidates.jsonl'), base)
-    # current candidates (another lane may have rebuilt them, e.g. with saturation hits) + extra rows not yet present
+    # current candidates (primary process may have rebuilt them, e.g. with saturation hits) + extra rows not yet present
     rows = read_jsonl(os.path.join(v, 'candidates.jsonl'))
     have = {r['cid'] for r in rows}
     added = 0

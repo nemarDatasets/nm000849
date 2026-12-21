@@ -1,4 +1,4 @@
-"""Open-access paper PDF for a dataset deposit (enrich lane, Bruno 5 Nov 2026 10:52 UTC).
+"""Open-access paper PDF for a dataset deposit (conversion workflow, Bruno 5 Nov 2026 10:52 UTC).
 
 For each dataset id: the top paper link of census/paper_links.csv with confidence confirmed or probable. Its OA locations
 are read from Europe PMC (REST core: license, PMCID) and OpenAlex (oa_locations: license, version, pdf_url). A PDF is
@@ -26,9 +26,9 @@ ALLOWED = {'cc-by': ('CC-BY', 'https://creativecommons.org/licenses/by/4.0/', 'r
            'cc-by-sa': ('CC-BY-SA', 'https://creativecommons.org/licenses/by-sa/4.0/', 'redistribution allowed'),
            'cc0': ('CC0', 'https://creativecommons.org/publicdomain/zero/1.0/', 'redistribution allowed'),
            'cc-by-nc': ('CC-BY-NC', 'https://creativecommons.org/licenses/by-nc/4.0/',
-                        'non-commercial redistribution allowed (private non-commercial copy)'),
+                        'non-commercial redistribution allowed (non-commercial distribution copy)'),
            'cc-by-nc-sa': ('CC-BY-NC-SA', 'https://creativecommons.org/licenses/by-nc-sa/4.0/',
-                           'non-commercial redistribution allowed (private non-commercial copy)')}
+                           'non-commercial redistribution allowed (non-commercial distribution copy)')}
 
 
 def norm_licence(s):

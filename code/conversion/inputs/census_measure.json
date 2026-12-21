@@ -1,7 +1,7 @@
 {
  "cid": "github:flexelectronicslab/fnirs_rigid-arithmetic-3bank",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/github/flexelectronicslab_fnirs_rigid-arithmetic-3bank",
+ "target_dir": ".",
  "time": "2026-11-04T13:54:31Z",
  "recordings": [
   {
