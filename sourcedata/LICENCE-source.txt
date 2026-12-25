@@ -1,4 +1,0 @@
-Licence of the original release (github:flexelectronicslab/fnirs_rigid-arithmetic-3bank) as stated by the source: CC-BY-NC-4.0 (LICENSE.md: Creative Commons Attribution-NonCommercial 4.0 International)
-Licence URL: https://creativecommons.org/licenses/by-nc/4.0/legalcode
-Licence statement source: LICENSE.md of the GitHub repository (GET 2026-11-13)
-Redistribution (census reading of the licence): non-commercial

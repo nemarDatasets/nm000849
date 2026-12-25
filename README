@@ -1,5 +1,7 @@
 # FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 This NEMAR dataset contains the released fNIRS recordings converted to BIDS-NIRS/SNIRF. `DatasetType` is `derivative`: the source files contain preprocessed, epoched hemoglobin concentrations, not raw continuous recordings. Source repository: https://github.com/FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank. Cite doi:10.3390/bios15020092.
 
 ## Dataset summary
