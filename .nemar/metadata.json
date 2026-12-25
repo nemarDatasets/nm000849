@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 10 participants performing mental arithmetic and resting blocks, collected with a wearable wireless rigid-probe system. The release contains preprocessed, epoched oxygenated and deoxygenated hemoglobin concentrations (660 and 840 nm; 10 Hz; 6 channels per recording) converted to BIDS-NIRS/SNIRF. It supports research on wearable fNIRS for cognitive activity monitoring.",
-  "methods_description": "Continuous-wave fNIRS at 660 nm and 840 nm was recorded at 10 Hz. Each participant file stacks trial blocks consisting of a baseline starting at -10 s, a 2-minute mental arithmetic segment, and a 2-minute resting segment. Signals were converted to oxygenated and deoxygenated hemoglobin concentrations using HOMER by the depositor. The study was approved by the Florida International University IRB.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 10 participants performing mental arithmetic and rest blocks, recorded with a rigid 3-bank wearable system. The released data are preprocessed, epoched oxygenated and deoxygenated hemoglobin concentrations (6 channels, 10 Hz) converted to BIDS-NIRS/SNIRF. Raw continuous recordings are not included.",
+  "methods_description": "Each participant file stacks trial blocks consisting of a baseline starting 10 s before the task, a 2-minute math segment and a 2-minute resting segment. Wavelengths were 660 nm and 840 nm. Signals were converted to oxygenated and deoxygenated hemoglobin concentrations using HOMER by the depositor. Data collection was approved by the Florida International University IRB.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -37,21 +37,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "mental arithmetic"
-    },
-    {
-      "term": "wearable sensors"
     },
     {
       "term": "hemoglobin concentration"
     },
     {
-      "term": "cognitive activity monitoring"
+      "term": "wearable sensors"
+    },
+    {
+      "term": "BIDS-NIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -94,11 +94,9 @@
     "45.37 MB (177 files)"
   ],
   "formats": [
-    ".csv",
     ".html",
     ".json",
     ".md",
-    ".pdf",
     ".png",
     ".py",
     ".sh",
@@ -107,5 +105,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3b2390ee545e27d51fc5c666df829181cbf57fa0d098db16a7e2027aa6242ad1"
+  "source_hash": "a8a8772c675637fe68aceaecd376338d1722b063b9e3c279c5980d20094a5bd9"
 }
