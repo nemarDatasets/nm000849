@@ -1,3 +1,6 @@
+1.0.15	2026-12-25
+  - README rewritten for the current file tree (no sourcedata/); segment labels documented; source repository pinned to its commit; internal paths, names and e-mail addresses removed from code/; quality-control report regenerated.
+
 1.0.14	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Removed internal workflow and workstation references; documented dataset contents and neuralreport QC output.

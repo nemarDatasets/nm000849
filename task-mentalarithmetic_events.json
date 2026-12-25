@@ -8,9 +8,15 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Segment label taken from the 'label' column of the released CSV files",
+    "Levels": {
+      "baseline": "Baseline starting 10 s before the task",
+      "mod": "Mental-arithmetic segment labelled 'mod' in the source file",
+      "hard": "Mental-arithmetic segment labelled 'hard' in the source file",
+      "resting": "Rest segment"
+    }
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Constant marker amplitude (1.0) written by the converter"
   }
 }

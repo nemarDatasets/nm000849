@@ -31,7 +31,7 @@
   "SourceDatasets": [
     {
       "URL": "https://github.com/FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank",
-      "Version": "2026-11-04"
+      "Version": "2e4af51ec4dbb76185755b5dfc3084ebced51756"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3390/bios15020092).",
@@ -43,5 +43,5 @@
     "National Science Foundation, EEC 1160483",
     "National Science Foundation, 1R01CA297854-01"
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.15"
 }

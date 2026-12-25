@@ -1,37 +1,32 @@
 # FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+BIDS-NIRS (SNIRF) copy of preprocessed, epoched haemoglobin concentrations from a mental-arithmetic experiment with a wearable rigid three-bank forehead fNIRS device.
 
-This NEMAR dataset contains the released fNIRS recordings converted to BIDS-NIRS/SNIRF. `DatasetType` is `derivative`: the source files contain preprocessed, epoched hemoglobin concentrations, not raw continuous recordings. Source repository: https://github.com/FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank. Cite doi:10.3390/bios15020092.
+## Source
 
-## Dataset summary
+- https://github.com/FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank (commit 2e4af51ec4dbb76185755b5dfc3084ebced51756)
+- Paper: M. Victorio, J. Dieffenderfer, T. Songkakul, J. Willeke, A. Bozkurt, V. A. Pozdin, Biosensors 15(2), 92 (2025), https://doi.org/10.3390/bios15020092
+- Licence: CC-BY-NC-4.0, as stated by the source repository (see LICENSE). Non-commercial use only.
 
-- 10 subjects (`sub-01` through `sub-10`) and 80 SNIRF recordings.
-- 6 channels per recording: 3 `NIRSCWHBO` and 3 `NIRSCWHBR`, 480 channels total.
-- Sampling rate: 10 Hz. Total recording duration: 5.558 hours (5.56 h).
-- License: CC-BY-NC-4.0. Ethics approval: FIU IRB 22-0506.
-- Each released epoch is represented as a separate run. Signal values were not filtered, resampled, cropped, or rescaled during conversion.
+## Dataset type: derivative
 
-## Directory layout
+The source CSV files contain oxygenated and deoxygenated haemoglobin concentrations, not raw continuous recordings. The paper states that the ADC data were low-pass filtered at 2 Hz before conversion with the modified Beer-Lambert law. Signal values were not filtered, resampled, cropped or rescaled during this conversion. The raw ADC values are not in the release.
 
-```text
-sub-01/ ... sub-10/                  BIDS subject data; 80 SNIRF recordings total
-derivatives/neuralreport/           QC report: report.html, summary.json, README.md,
-                                    dataset_description.json
-sourcedata/                         GitHub release files (CSV and README), source notes,
-                                    subject mapping, and the associated paper
-  github_flexelectronicslab_fnirs_rigid-arithmetic-3bank/
-                                    Preserved source release files
-  paper/                            Paper PDF, extracted text, and license
-code/                               Conversion, processing, QC, and review materials
-  qc/                               QC tables, JSON summaries, and three PNG figures
-```
+## Contents
 
-The neuralreport summary covers 10 subjects and 80 recordings at 10 Hz, with 6 channels per recording; its HTML report is approximately 115 KB. The three QC PNG figures remain in `code/qc/`, and the associated paper PDF remains in `sourcedata/paper/`. These are retained as dataset documentation and source material. The `sourcedata/` directory contains the preserved GitHub release files, including CSV and README files; see [sourcedata/README](sourcedata/README) for provenance and inventory.
+- 10 subjects (sub-01 to sub-10), 80 SNIRF recordings, 5.558 hours in total; task label `mentalarithmetic`.
+- Each released trial block is one run of 250.1 s: a baseline starting 10 s before the task, a 2-minute arithmetic segment and a 2-minute rest segment. The time column restarts in each block, so the intervals between blocks are unknown.
+- 6 channels per recording (3 NIRSCWHBO, 3 NIRSCWHBR), 10 Hz. Wavelengths reported by the paper: 660 nm and 840 nm. The release states no channel units; optode coordinates are not given.
+- Event labels `baseline`, `mod`, `hard` and `resting` are copied from the `label` column of the CSV files. The source README describes 2-digit and 3-digit additions; this copy does not assume which of `mod` or `hard` is which.
+- The paper and source README describe two protocols: participants 1-5 (5 cycles) and participants 6-10 (3 cycles, longer rest before and after). The long rest periods are not part of the released blocks.
+- participants.tsv lists participant_id only. Subject numbers follow the participant numbers of the release.
+- derivatives/neuralreport/: automated quality-control report.
+- code/: conversion, processing and quality-control scripts and reports; code/qc/ holds three channel-distribution plots.
 
-## Data notes
+## What is not included
 
-The released files contain oxygenated and deoxygenated hemoglobin concentrations, converted to `NIRSCWHBO` and `NIRSCWHBR`. Wavelengths reported by the source and paper are 660 nm and 840 nm. The CSV time column restarts within each epoch, so intervals between epochs are unavailable. Channel units are not stated by the release. Optode coordinates are unavailable in the converted recordings.
+The source CSV files and the paper are not copied here (an earlier version had a sourcedata/ folder, removed on 2026-12-25); get them from the links above.
 
-Only `participant_id` is listed in `participants.tsv`. Source identifiers that could identify participants were replaced with pseudonymous labels; the mapping is in `sourcedata/subject_mapping.tsv`.
+## Ethics
 
+The paper states: "The study was conducted in accordance with the Declaration of Helsinki and approved by the Institutional Review Board of Florida International University (FIU 22-0506)." Informed consent was obtained from all subjects according to the paper.
