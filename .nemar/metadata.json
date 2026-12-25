@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 10 participants performing mental arithmetic and rest blocks, recorded with a rigid 3-bank wearable system. The released data are preprocessed, epoched oxygenated and deoxygenated hemoglobin concentrations (6 channels, 10 Hz) converted to BIDS-NIRS/SNIRF. Raw continuous recordings are not included.",
-  "methods_description": "Each participant file stacks trial blocks consisting of a baseline starting 10 s before the task, a 2-minute math segment and a 2-minute resting segment. Wavelengths were 660 nm and 840 nm. Signals were converted to oxygenated and deoxygenated hemoglobin concentrations using HOMER by the depositor. Data collection was approved by the Florida International University IRB.",
+  "description": "A BIDS-NIRS (SNIRF) copy of preprocessed, epoched oxygenated and deoxygenated hemoglobin concentrations from a mental-arithmetic experiment. Ten participants wore a wearable rigid three-bank forehead fNIRS device. Each trial block comprises a baseline, a 2-minute arithmetic segment and a 2-minute rest segment, recorded at 10 Hz on 6 channels. The raw ADC recordings are not included in the release.",
+  "methods_description": "Data were acquired with a wearable wireless continuous-wave fNIRS device using 660 nm and 840 nm wavelengths. ADC data were low-pass filtered at 2 Hz and converted to hemoglobin concentrations with the modified Beer-Lambert law (HOMER). Participants 1-5 completed 5 task cycles and participants 6-10 completed 3 cycles with longer rest periods. Each block contains a baseline starting 10 s before the task, 2 minutes of mental arithmetic and 2 minutes of rest.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -37,21 +37,22 @@
       "term": "fNIRS"
     },
     {
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
       "term": "mental arithmetic"
+    },
+    {
+      "term": "wearable device"
     },
     {
       "term": "hemoglobin concentration"
     },
     {
-      "term": "wearable sensors"
+      "term": "forehead"
     },
     {
-      "term": "BIDS-NIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "cognitive monitoring"
     }
   ],
   "related_identifiers": [
@@ -91,7 +92,7 @@
     "nirs"
   ],
   "sizes": [
-    "45.37 MB (177 files)"
+    "26.94 MB (161 files)"
   ],
   "formats": [
     ".html",
@@ -105,5 +106,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a8a8772c675637fe68aceaecd376338d1722b063b9e3c279c5980d20094a5bd9"
+  "source_hash": "2a724244a39fb455f467c5226baa3ab1b648765cdc691b59196965ca8ff4d18d"
 }
