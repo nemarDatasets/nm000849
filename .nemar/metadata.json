@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank",
-  "description": "BIDS-NIRS (SNIRF) derivative of preprocessed, epoched oxygenated and deoxygenated haemoglobin concentrations recorded with a wearable rigid three-bank forehead fNIRS device during a mental-arithmetic task. Ten participants completed moderate (2-digit) and hard (3-digit) arithmetic blocks, each followed by rest, giving 80 blocks of about 250 s sampled at 10 Hz. The data support evaluation of wearable fNIRS for cognitive activity monitoring.",
-  "methods_description": "Participants performed 2-minute blocks of moderate or hard mental arithmetic, each followed by a 2-minute rest and preceded by a 10 s baseline. A wearable wireless fNIRS device with three forehead banks (source-detector separations of 20, 17.5 and 15 mm; wavelengths of 660 and 840 nm) sampled at 10 Hz. ADC data were low-pass filtered at 2 Hz and converted to haemoglobin concentrations with the modified Beer-Lambert law in HOMER. The result was then converted to SNIRF.",
+  "description": "A BIDS-NIRS (SNIRF) derivative of preprocessed, epoched oxygenated and deoxygenated haemoglobin concentrations from a mental-arithmetic experiment. Ten participants were recorded with a wearable rigid three-bank forehead fNIRS device during moderate (2-digit) and hard (3-digit) arithmetic, each followed by rest. The release contains 80 blocks of 250.1 s, sampled at 10 Hz with six channels per block.",
+  "methods_description": "Participants performed alternating 2-minute blocks of moderate or hard mental arithmetic, each followed by a 2-minute rest, with a 10 s baseline before the task. A wearable rigid fNIRS device with three forehead banks (nominal separations 20, 17.5 and 15 mm) recorded at 660 and 840 nm and 10 Hz. ADC data were low-pass filtered at 2 Hz and converted to haemoglobin concentrations with the modified Beer-Lambert law in HOMER.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -39,6 +39,7 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
@@ -52,6 +53,9 @@
     },
     {
       "term": "cognitive workload"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -105,5 +109,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1da863d4ee776238ca648dd2ef9ab89a7b609ffc838136364a8e696b20c103ee"
+  "source_hash": "628711afa06606b499e20b12a0bb5f2f0dba7fc6136ab1606126a94aaa4edf17"
 }
