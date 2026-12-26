@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank",
-  "description": "A BIDS-NIRS (SNIRF) derivative of preprocessed, epoched oxygenated and deoxygenated haemoglobin concentrations from a mental-arithmetic experiment. Ten participants were recorded with a wearable rigid three-bank forehead fNIRS device during moderate (2-digit) and hard (3-digit) arithmetic, each followed by rest. The release contains 80 blocks of 250.1 s, sampled at 10 Hz with six channels per block.",
-  "methods_description": "Participants performed alternating 2-minute blocks of moderate or hard mental arithmetic, each followed by a 2-minute rest, with a 10 s baseline before the task. A wearable rigid fNIRS device with three forehead banks (nominal separations 20, 17.5 and 15 mm) recorded at 660 and 840 nm and 10 Hz. ADC data were low-pass filtered at 2 Hz and converted to haemoglobin concentrations with the modified Beer-Lambert law in HOMER.",
+  "description": "A BIDS-NIRS (SNIRF) derivative of preprocessed, epoched oxygenated and deoxygenated haemoglobin concentrations recorded with a wearable rigid three-bank forehead fNIRS device during a mental-arithmetic task. Ten participants completed moderate (2-digit) and hard (3-digit) arithmetic blocks, each followed by rest. The dataset contains 80 blocks of 250.1 s sampled at 10 Hz.",
+  "methods_description": "Participants performed 2-minute moderate or hard mental-arithmetic segments, each followed by 2 minutes of rest, with a 10 s baseline. A wearable rigid three-bank forehead fNIRS device recorded at 10 Hz with 660 nm and 840 nm wavelengths. Source-detector separations were 20, 17.5 and 15 mm. ADC data were low-pass filtered at 2 Hz and converted to haemoglobin concentrations with the modified Beer-Lambert law in HOMER.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -37,12 +37,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "mental arithmetic"
     },
     {
@@ -55,7 +49,9 @@
       "term": "cognitive workload"
     },
     {
-      "term": "SNIRF"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -101,7 +97,6 @@
     ".html",
     ".json",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -109,5 +104,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "628711afa06606b499e20b12a0bb5f2f0dba7fc6136ab1606126a94aaa4edf17"
+  "source_hash": "b1a701a112c1a7cfda0dc2d178c6dcc6b7bde2594facf2ec45266178d6a5a228"
 }
