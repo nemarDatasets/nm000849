@@ -11,9 +11,9 @@
     "Description": "Segment label taken from the 'label' column of the released CSV files",
     "Levels": {
       "baseline": "Baseline starting 10 s before the task",
-      "mod": "Mental-arithmetic segment labelled 'mod' in the source file",
-      "hard": "Mental-arithmetic segment labelled 'hard' in the source file",
-      "resting": "Rest segment"
+      "mod": "Moderate mental arithmetic, 2-digit (2-minute segment)",
+      "hard": "Hard mental arithmetic, 3-digit (2-minute segment)",
+      "resting": "2-minute rest segment after each math segment"
     }
   },
   "value": {

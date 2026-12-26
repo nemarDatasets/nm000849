@@ -1,7 +1,9 @@
 1.0.16	2026-12-26
-  - Removed code/conversion/inputs/census_measure.json (internal input file).
-  - LICENSE replaced with the official NEMAR publication text for CC-BY-NC-4.0.
-  - Placeholder contact addresses in code/ kept; workstation paths and SLURM references removed earlier.
+  - README and task-mentalarithmetic_events.json: event labels defined as in the source CSV/README.md (mod = 2-digit, hard = 3-digit); run order explained.
+  - dataset_description.json: Funding corrected to match the funding statement of the paper (grant 1R01CA297854-01 is from the National Cancer Institute, NIH; EEC 1160483 is NERC for ASSIST).
+  - participants.json: participant_id description corrected.
+  - code/README: states that run.sh is kept for reference and which inputs are not included.
+  - No recording, channel or event table changed.
 
 1.0.15	2026-12-25
   - README rewritten for the current file tree (no sourcedata/); segment labels documented; source repository pinned to its commit; internal paths, names and e-mail addresses removed from code/; quality-control report regenerated.

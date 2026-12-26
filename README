@@ -15,13 +15,13 @@ The source CSV files contain oxygenated and deoxygenated haemoglobin concentrati
 ## Contents
 
 - 10 subjects (sub-01 to sub-10), 80 SNIRF recordings, 5.558 hours in total; task label `mentalarithmetic`.
-- Each released trial block is one run of 250.1 s: a baseline starting 10 s before the task, a 2-minute arithmetic segment and a 2-minute rest segment. The time column restarts in each block, so the intervals between blocks are unknown.
+- Each released trial block is one run of 250.1 s: a baseline starting 10 s before the task, a 2-minute arithmetic segment and a 2-minute rest segment. The time column restarts in each block, so the intervals between blocks are unknown. Run numbers follow the order of the blocks in the source CSV files, where all `mod` blocks come before all `hard` blocks; they do not give the order in which the blocks were performed.
 - 6 channels per recording (3 NIRSCWHBO, 3 NIRSCWHBR), 10 Hz. Wavelengths reported by the paper: 660 nm and 840 nm. The release states no channel units; optode coordinates are not given.
-- Event labels `baseline`, `mod`, `hard` and `resting` are copied from the `label` column of the CSV files. The source README describes 2-digit and 3-digit additions; this copy does not assume which of `mod` or `hard` is which.
+- Event labels `baseline`, `mod`, `hard` and `resting` are copied from the `label` column of the CSV files. The source file CSV/README.md defines them: `mod` is a 2-minute segment of moderate math (2-digit), `hard` is a 2-minute segment of hard math (3-digit), and `resting` is the 2-minute segment after each math segment.
 - The paper and source README describe two protocols: participants 1-5 (5 cycles) and participants 6-10 (3 cycles, longer rest before and after). The long rest periods are not part of the released blocks.
 - participants.tsv lists participant_id only. Subject numbers follow the participant numbers of the release.
 - derivatives/neuralreport/: automated quality-control report.
-- code/: conversion, processing and quality-control scripts and reports; code/qc/ holds three channel-distribution plots.
+- code/: conversion, processing and quality-control scripts and reports, kept for reference (see code/README); code/qc/ holds three channel-distribution plots.
 
 ## What is not included
 
