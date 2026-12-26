@@ -1,3 +1,7 @@
+1.0.20	2026-12-26
+  - Corrected the historical account of the source snapshot and label table. README.md now distinguishes the protocol order from the CSV block order and identifies the licence holder.
+  - Fixed path substitution in code/conversion/reproduce.py and clarified the processing steps for haemoglobin data. All 80 recordings are unchanged.
+
 1.0.19	2026-12-26
   - Clarified which historical source files have since been removed.
   - Set aside three generated QC plots, two paper comparison files and an internal measurement inventory. The QC tables, scripts and all recordings remain.
@@ -25,8 +29,9 @@
   - README rewritten for the current file tree (no sourcedata/); segment labels documented; source repository pinned to its commit; internal paths, names and e-mail addresses removed from code/; quality-control report regenerated.
 
 1.0.14	2026-12-21
-	- Removed internal workflow and workstation references; documented dataset contents and neuralreport QC output.
-	- Pinned the source repository snapshot date in SourceDatasets.
+  - Removed internal workflow and workstation references; documented dataset contents and neuralreport QC output.
+  - Pinned the source repository snapshot date in SourceDatasets.
+  - Renamed the former subject label table from subject_map.tsv to subject_mapping.tsv. The table was removed with the source files on 2026-12-25.
 
 1.0.13	2026-11-30
   - CHANGES rewritten as a consistent, dated release history; no data changed.
@@ -51,7 +56,7 @@
   - dataset_description.json: GeneratedBy description reworded accordingly.
 
 1.0.7	2026-11-17
-  - README: outdated note saying that the original files are not included removed (they are under sourcedata/).
+  - Updated README to reflect the source files included in that release. Those files were removed on 2026-12-25.
 
 1.0.6	2026-11-14
   - README and sourcedata licence lines updated to match the source's stated licence (re-checked 2026-11-13)

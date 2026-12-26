@@ -1,7 +1,7 @@
 # code/ of this NEMAR deposit
 
 - conversion/scripts/: a sanitised copy of the fnirs_bids converter from commit ca02b73ce3 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/github_flexelectronicslab_fnirs_rigid_arithmetic_3bank.json when one was used).
-- conversion/inputs/: the conversion plan (plan_row.json).
+- conversion/inputs/: the original conversion plan (plan_row.json). Its device, hours and licence fields reflect the initial inventory. See the root README for the verified device, duration and licence.
 - conversion/run.sh: the command used for the conversion, kept for reference. It does not run from this copy as it stands: it also needs the original CSV data and two external inputs (census_row.json and census_measure.json). These are absent from this copy.
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
 - review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.

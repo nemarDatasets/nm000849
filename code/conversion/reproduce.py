@@ -12,7 +12,11 @@ old = plan['local_path'].rstrip('/')
 src = os.path.abspath(a.source)
 def reroot(x):
     if isinstance(x, str):
-        return x.replace(old, src)
+        if x == old:
+            return src
+        if old and x.startswith(old + '/'):
+            return os.path.join(src, x[len(old) + 1:])
+        return x
     if isinstance(x, list):
         return [reroot(v) for v in x]
     if isinstance(x, dict):
