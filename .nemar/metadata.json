@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank",
-  "description": "A BIDS-NIRS (SNIRF) derivative of preprocessed, epoched oxygenated and deoxygenated haemoglobin concentrations recorded with a wearable rigid three-bank forehead fNIRS device during a mental-arithmetic task. Ten participants completed moderate (2-digit) and hard (3-digit) arithmetic blocks, each followed by rest. The dataset contains 80 blocks of 250.1 s sampled at 10 Hz.",
-  "methods_description": "Participants performed 2-minute moderate or hard mental-arithmetic segments, each followed by 2 minutes of rest, with a 10 s baseline. A wearable rigid three-bank forehead fNIRS device recorded at 10 Hz with 660 nm and 840 nm wavelengths. Source-detector separations were 20, 17.5 and 15 mm. ADC data were low-pass filtered at 2 Hz and converted to haemoglobin concentrations with the modified Beer-Lambert law in HOMER.",
+  "description": "BIDS-NIRS (SNIRF) derivative of preprocessed, epoched oxygenated and deoxygenated haemoglobin concentrations from a mental-arithmetic experiment. Ten participants wore a wearable rigid three-bank forehead fNIRS device while performing moderate (2-digit) and hard (3-digit) addition, each followed by rest. The release contains 80 blocks of 250.1 s sampled at 10 Hz, converted from the source laboratory's HOMER-processed CSV files.",
+  "methods_description": "Wearable continuous-wave fNIRS with three forehead banks (660 nm and 840 nm; nominal separations 20, 17.5 and 15 mm) sampled at 10 Hz. ADC data were low-pass filtered at 2 Hz and converted to haemoglobin concentrations with the modified Beer-Lambert law in HOMER. Each block comprises a 10 s baseline, 2 min of arithmetic and 2 min of rest.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -46,7 +46,10 @@
       "term": "hemoglobin concentration"
     },
     {
-      "term": "cognitive workload"
+      "term": "forehead"
+    },
+    {
+      "term": "SNIRF"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -104,5 +107,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b1a701a112c1a7cfda0dc2d178c6dcc6b7bde2594facf2ec45266178d6a5a228"
+  "source_hash": "ce2d1d807aa0aa44564e6c110d43dc3c328c3ccd2af1c18e884f873b62ef2d7e"
 }
