@@ -18,8 +18,8 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "Depositor processing (as released)",
-      "Description": "Preprocessed/epoched as released by the depositor: this copy converts the released derivative files, not a raw recording. CSV/README.md: 'Files converted to oxygenated and deoxygenated hemoglobin concentrations using HOMER'. Each participant file stacks trial blocks (a baseline from -10 s, a 2-minute math segment and a 2-minute resting segment) and the time column restarts in every block. The raw ADC files are not in the release (RAW/ holds only a README; SNIRF 'coming soon'), and the continuous session cannot be rebuilt from the blocks."
+      "Name": "HOMER",
+      "Description": "The source laboratory released blocks of oxygenated and deoxygenated haemoglobin concentrations. Its CSV documentation identifies HOMER as the conversion software. Each block starts 10 seconds before arithmetic and includes the subsequent rest period."
     },
     {
       "Name": "fnirs_bids converter",
@@ -36,12 +36,12 @@
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3390/bios15020092).",
   "EthicsApprovals": [
-    "approved by the Institutional Review Board of Florida International University (FIU 22-0506)"
+    "The study was conducted in accordance with the Declaration of Helsinki and approved by the Institutional Review Board of Florida International University (FIU 22-0506)."
   ],
   "Funding": [
     "National Science Foundation, IIS 2037328",
     "NERC for ASSIST, EEC 1160483",
     "National Institutes of Health, National Cancer Institute, 1R01CA297854-01"
   ],
-  "Version": "1.0.16"
+  "Version": "1.0.17"
 }
