@@ -1,3 +1,7 @@
+1.0.18	2026-12-26
+  - Linked the source licence at the converted commit in README.md.
+  - Removed references to unrelated private repositories from two pipeline script comments. Script behaviour and recordings are unchanged.
+
 1.0.17	2026-12-26
   - Corrected the release date and historical filename for 1.0.12 and clarified the title history and removal of source files.
   - README.md now describes all ten input files, the 80 blocks, event timing and optode spacing at source commit 2e4af51ec4dbb76185755b5dfc3084ebced51756.

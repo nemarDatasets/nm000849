@@ -6,7 +6,7 @@ BIDS-NIRS derivative (SNIRF) of preprocessed, epoched haemoglobin concentrations
 
 - https://github.com/FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank (commit 2e4af51ec4dbb76185755b5dfc3084ebced51756)
 - Paper: M. Victorio, J. Dieffenderfer, T. Songkakul, J. Willeke, A. Bozkurt, V. A. Pozdin, Biosensors 15(2), 92 (2025), https://doi.org/10.3390/bios15020092
-- Licence: CC-BY-NC-4.0, as stated by the source repository (see LICENSE). Non-commercial use only.
+- Licence: CC-BY-NC-4.0, as stated in the [source licence](https://github.com/FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank/blob/2e4af51ec4dbb76185755b5dfc3084ebced51756/LICENSE.md) and reproduced in LICENSE. Non-commercial use only.
 
 ## Dataset type: derivative
 
