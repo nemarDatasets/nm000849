@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Re-run the BIDS conversion of github_flexelectronicslab_fnirs_rigid_arithmetic_3bank from sourcedata/github_flexelectronicslab_fnirs_rigid-arithmetic-3bank/ (converter commit ca02b73ce3).
 # usage: bash code/conversion/run.sh <deposit root (this dataset)> <new output dir> [work dir]
-# Needs python 3.12 with code/conversion/requirements.txt. The converter reads the census record of the release
+# Needs python 3.12 with code/conversion/requirements.txt. The converter reads externally supplied census records
 # (code/conversion/inputs/); reproduce.py points it at sourcedata/github_flexelectronicslab_fnirs_rigid-arithmetic-3bank/ instead of the campaign path
 # (.). Archives are staged (extracted) into the work dir. Output is a new BIDS tree; compare with this one.
 set -euo pipefail

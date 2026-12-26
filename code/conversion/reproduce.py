@@ -1,4 +1,4 @@
-"""Run fnirs_bids.convert with the bundled census inputs and sourcedata/ as the release root (conversion workflow)."""
+"""Run fnirs_bids.convert with the externally supplied census inputs and sourcedata/ as the release root (conversion workflow)."""
 import argparse, json, os, sys
 ap = argparse.ArgumentParser()
 for k in ('--id', '--source', '--inputs', '--out', '--work', '--config', '--commit'):

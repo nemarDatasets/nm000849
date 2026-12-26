@@ -26,11 +26,11 @@ All ten participant CSV files in the [pinned GitHub release](https://github.com/
 - The paper and source README describe two protocols: participants 1-5 (5 cycles) and participants 6-10 (3 cycles, longer rest before and after). The long rest periods are not part of the released blocks.
 - participants.tsv lists participant_id only. Subject numbers follow the participant numbers of the release.
 - derivatives/neuralreport/: automated quality-control report.
-- code/: conversion, processing and quality-control scripts and reports, kept for reference (see code/README); code/qc/ holds three channel-distribution plots.
+- code/: conversion, processing and quality-control scripts and reports, kept for reference (see code/README). The channel summaries are in code/qc/.
 
 ## What is not included
 
-The source CSV files and the paper are not copied here (an earlier version had a sourcedata/ folder, removed on 2026-12-25); get them from the links above.
+This copy omits three generated plots, internal paper comparison notes and the conversion inventory. The source CSV files and the paper are not copied here (an earlier version had a sourcedata/ folder, removed on 2026-12-25); get them from the links above.
 
 ## Ethics
 
