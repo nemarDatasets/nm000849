@@ -1,4 +1,5 @@
 1.0.22	2026-12-27
+  - README.md states that the HbO series of banks 2 and 3 are identical in runs 1 to 5 of sub-03. No recording changed.
   - Listed FlexElectronicsLab first in dataset_description.json to match the catalogue. README.md explains the attribution and retains the paper authors in citation order.
 
 1.0.21	2026-12-27
