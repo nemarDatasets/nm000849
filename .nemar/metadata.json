@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank",
-  "description": "BIDS-NIRS (SNIRF) derivative of preprocessed, epoched oxygenated and deoxygenated haemoglobin concentrations recorded with a wearable rigid three-bank forehead fNIRS device during a mental-arithmetic task. It includes 80 blocks from 10 participants, each with a baseline, a 2-minute arithmetic segment (moderate 2-digit or hard 3-digit addition) and a 2-minute rest segment. The data are converted from the public release of the Flexible Electronics Lab.",
-  "methods_description": "Participants performed alternating two-digit and three-digit addition and rest cycles while wearing a wearable wireless fNIRS device with three forehead banks (nominal separations 20, 17.5 and 15 mm) using 660 nm and 840 nm wavelengths, sampled at 10 Hz. ADC data were low-pass filtered at 2 Hz and converted to haemoglobin concentrations with the modified Beer-Lambert law using HOMER. The blocks were then converted to SNIRF/BIDS-NIRS.",
+  "description": "A BIDS-NIRS (SNIRF) derivative of preprocessed, epoched oxygenated and deoxygenated haemoglobin concentrations from a mental-arithmetic experiment. Ten participants wore a wearable rigid three-bank forehead fNIRS device and completed moderate (2-digit) and hard (3-digit) arithmetic blocks, each followed by rest. The release contains 80 blocks sampled at 10 Hz, with baseline, arithmetic and resting events.",
+  "methods_description": "Data were acquired with a wearable wireless rigid three-bank forehead fNIRS device using 660 nm and 840 nm wavelengths. Raw ADC data were low-pass filtered at 2 Hz and converted to haemoglobin concentrations with the modified Beer-Lambert law in HOMER. Each 250.1 s block comprises a 10 s baseline, 2 minutes of arithmetic and 2 minutes of rest. Source separations were nominally 20, 17.5 and 15 mm for banks 1, 2 and 3.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -39,6 +39,7 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
@@ -104,5 +105,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0df622adc573d4302713d09c01c2c444fda92e661eac00ea01aac1f49259a4ac"
+  "source_hash": "5e7046ff696bf51aedac26d7f2823ebf490be328f49fe48247789733860bdba7"
 }
