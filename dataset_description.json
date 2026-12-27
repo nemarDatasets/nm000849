@@ -4,13 +4,13 @@
   "DatasetType": "derivative",
   "License": "CC-BY-NC-4.0",
   "Authors": [
+    "FlexElectronicsLab",
     "Mauro Victorio",
     "James Dieffenderfer",
     "Tanner Songkakul",
     "Josh Willeke",
     "Alper Bozkurt",
-    "Vladimir A. Pozdin",
-    "FlexElectronicsLab"
+    "Vladimir A. Pozdin"
   ],
   "ReferencesAndLinks": [
     "https://github.com/FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank",
@@ -43,5 +43,5 @@
     "NERC for ASSIST, EEC 1160483",
     "National Institutes of Health, National Cancer Institute, 1R01CA297854-01"
   ],
-  "Version": "1.0.21"
+  "Version": "1.0.22"
 }

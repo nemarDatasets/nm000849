@@ -1,3 +1,6 @@
+1.0.22	2026-12-27
+  - Listed FlexElectronicsLab first in dataset_description.json to match the catalogue. README.md explains the attribution and retains the paper authors in citation order.
+
 1.0.21	2026-12-27
   - Placed the adoption of the repository title under the release number in use on that date. Clarified when the QC report, licence text, conversion inventory and README filename changed.
   - Linked the source attribution notice, CSV documentation and published ethics statement in README.md. Clarified the scope of the 15 source files and rest periods.
