@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank",
-  "description": "BIDS-NIRS (SNIRF) derivative of preprocessed, epoched oxygenated and deoxygenated haemoglobin concentrations recorded with a wearable rigid three-bank forehead fNIRS device during a mental-arithmetic task. It contains 80 blocks from 10 participants, each with a baseline, a 2-minute moderate (2-digit) or hard (3-digit) arithmetic segment, and a 2-minute rest segment. The data were converted from the laboratory's public release for cognitive activity monitoring research.",
-  "methods_description": "Haemoglobin concentrations were acquired at 10 Hz with a three-bank forehead fNIRS device using 660 nm and 840 nm wavelengths. ADC data were low-pass filtered at 2 Hz and converted with the modified Beer-Lambert law in HOMER. Each 250.1 s block starts 10 s before arithmetic and includes the subsequent rest period. The release was then converted to BIDS-NIRS (SNIRF).",
+  "description": "A BIDS-NIRS (SNIRF) derivative of preprocessed, epoched oxygenated and deoxygenated haemoglobin concentrations from a mental-arithmetic experiment. Ten participants wore a wearable rigid three-bank forehead fNIRS device and performed moderate (2-digit) and hard (3-digit) arithmetic, each followed by rest. The release contains 80 blocks of 250.1 s each, sampled at 10 Hz, with six HbO/HbR channels per block.",
+  "methods_description": "A wearable wireless forehead fNIRS device with three source-detector banks (nominal separations 20, 17.5 and 15 mm) recorded at 660 and 840 nm. ADC data were low-pass filtered at 2 Hz and converted to haemoglobin concentrations with the modified Beer-Lambert law using HOMER. Each block comprises a 10 s baseline, a 2-minute arithmetic segment and a 2-minute rest segment. Participants 1-5 completed 5 cycles and participants 6-10 completed 3 cycles.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -37,7 +37,9 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "mental arithmetic"
@@ -52,7 +54,7 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "cognitive workload"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -92,7 +94,7 @@
     "nirs"
   ],
   "sizes": [
-    "26.94 MB (161 files)"
+    "13.47 MB (81 files)"
   ],
   "formats": [
     ".html",
@@ -105,5 +107,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "820ebb5bddc278bb5401e7ee4490aed30572708b9e47e69d2436a7ba44deb272"
+  "source_hash": "0033becd1bc065b07ec1ff4fce45072e4edb9d9633f75d97053fc6799aefd63e"
 }
