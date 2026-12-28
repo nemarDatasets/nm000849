@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000849-blue)](https://doi.org/10.82901/nemar.nm000849)
+
 # FlexElectronicsLab/fNIRS_rigid-arithmetic-3bank
 
 BIDS-NIRS derivative (SNIRF) of preprocessed, epoched haemoglobin concentrations from a mental-arithmetic experiment with a wearable rigid three-bank forehead fNIRS device.
